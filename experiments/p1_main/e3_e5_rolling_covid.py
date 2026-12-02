@@ -1,5 +1,5 @@
-"""KEŞİF AMAÇLI E3 (kayan başlangıçlı doğrulama) ve E5 (COVID kırılmasında doğruluk). EXPLORATORY_PLAN.md.
-Ana analiz ayarları (rq1_params.json) değiştirilmeden kullanılır; tohum 0."""
+"""Exploratory analyses E3 (rolling-origin evaluation) and E5 (accuracy across the COVID-19 break), see
+EXPLORATORY_PLAN.md. The tuned settings of the main analysis (rq1_params.json) are reused unchanged; seed 0."""
 import os
 import sys
 import time
@@ -39,7 +39,7 @@ def summarise(R, bb):
             "EBM_minus_LR": R["EBM"]["auc"] - R["LR"]["auc"]}
 
 
-res = {"note": "Keşif amaçlı; ön kayıtta yok.", "E3": {"bgh": {}, "cc2019": {}}}
+res = {"note": "Exploratory; not pre-registered.", "E3": {"bgh": {}, "cc2019": {}}}
 rq1 = load_json("rq1_results.json")
 BB = {c: rq1["datasets"][c]["best_blackbox_by_val"] for c in ["D1", "D3"]}
 

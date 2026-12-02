@@ -1,4 +1,4 @@
-"""Aşama 6 / RQ5: güvenilir karar, kalibrasyon ve zaman kaymasına uyarlanmış conformal (ANALYSIS_PLAN.md §6)."""
+"""Stage 6 / RQ5: calibration and conformal prediction adapted to drift (ANALYSIS_PLAN.md §6)."""
 import os
 import sys
 import warnings

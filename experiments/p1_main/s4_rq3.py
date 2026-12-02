@@ -1,6 +1,6 @@
-"""Aşama 4 / RQ3: açıklamalar ve veri kalitesi (ANALYSIS_PLAN.md §4).
-3a sistemik ölü değişkenler, 3b gerçek 2020 çöküşünde yerelleştirme (XAI ve XAI'siz rakipler),
-3c etkileşim sızıntısı, 3d gereklilik filtresi. Her bölüm ayrı JSON'a yazılır ve varsa atlanır."""
+"""Stage 4 / RQ3: explanations and data quality (ANALYSIS_PLAN.md §4).
+3a systemic dead features, 3b localisation of the real 2020 collapse (XAI and non-XAI methods),
+3c interaction leak, 3d necessity filter. Each part writes its own JSON file and is skipped if that file exists."""
 import os
 import sys
 import time
@@ -19,7 +19,7 @@ from sklearn.metrics import roc_auc_score
 from p1common import BR_STORAGE, RESULTS, TA, TG, dedupe, load_bgh, log, make_model, save
 
 NJ = int(os.environ.get("NJOBS", "6"))
-PILOT = {}  # LightGBM pilot parameters (defaults in make_model)
+PILOT = {}  # LightGBM settings of the pilot study (defaults in make_model)
 N_TRAIN, N_PER, MIN_ROWS = 60000, 3000, 1000
 
 

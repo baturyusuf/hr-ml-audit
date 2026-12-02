@@ -1,7 +1,7 @@
-"""KEŞİF AMAÇLI (ön kayıtta yok; RQ4 sonuçları görüldükten sonra eklendi).
-Soru: BGH'de ırka göre EO'nun eğitim penceresine göre değişmesi örnekleme gürültüsünü aşıyor mu?
-Her pencere için EO (sabit eşik ve eşitlenmiş seçilme oranı) bootstrap %95 aralığı; ayrıca model tohumu
-değiştiğinde EO'nun ne kadar oynadığı (5 tohum)."""
+"""Exploratory (not pre-registered; added after the RQ4 results were known).
+Question: does the variation of the race EO gap on BGH across training windows exceed sampling noise?
+For each window: bootstrap 95% intervals of EO at the fixed threshold and at the matched selection rate, and the
+variation of EO across five model seeds."""
 import os
 import sys
 import warnings
@@ -49,5 +49,5 @@ for W in [79, 82, 83, 84]:
               "selection_rate_fixed_seeds": [float(v[0].mean()) for v in seeds.values()]}
     log(f"<= {W}: EO fixed {out[W]['EO_fixed']:+.3f} {np.round(out[W]['EO_fixed_ci'], 3)} seeds {np.round(out[W]['EO_fixed_seeds'], 3)} | "
         f"matched {out[W]['EO_matched']:+.3f} {np.round(out[W]['EO_matched_ci'], 3)} seeds {np.round(out[W]['EO_matched_seeds'], 3)}")
-save("rq4_window_ci_exploratory.json", {"note": "Keşif amaçlı; ön kayıtta yok.", "windows": out})
+save("rq4_window_ci_exploratory.json", {"note": "Exploratory; not pre-registered.", "windows": out})
 log("done")

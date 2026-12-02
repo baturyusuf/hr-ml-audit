@@ -1,6 +1,6 @@
-"""Proje 1 ana analizleri için ortak yükleyiciler, modeller ve ölçütler.
+"""Shared data loaders, models and metrics of the main analyses.
 
-Kurallar: sonuç dosyalarına satır düzeyinde veri yazılmaz; yalnızca özet istatistikler.
+Result files contain aggregate statistics only, never row-level data.
 """
 import datetime as _dt
 import json

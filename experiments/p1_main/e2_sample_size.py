@@ -1,4 +1,5 @@
-"""KEŞİF AMAÇLI E2: LIME ve KernelSHAP kararsızlığı örneklem büyüklüğüne bağlı mı? (EXPLORATORY_PLAN.md)"""
+"""Exploratory analysis E2: does the instability of LIME and KernelSHAP depend on the sampling budget?
+(EXPLORATORY_PLAN.md)"""
 import os
 import sys
 import time
@@ -20,7 +21,7 @@ PAR = load_json("rq1_params.json")
 LIME_N = [1000, 2000, 5000, 10000]
 KS_N = [500, 1000, 2000, 4000]
 mj = lambda A, B: float(np.mean([jaccard(topk(a, 5), topk(b, 5)) for a, b in zip(A, B)]))
-res = {"note": "Keşif amaçlı; ön kayıtta yok."}
+res = {"note": "Exploratory; not pre-registered."}
 for c in ["D1", "D3"]:
     D = get_dataset(c)
     Xtr, ytr, Xte = D["Xtr"], D["ytr"], D["Xte"]

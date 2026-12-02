@@ -1,9 +1,12 @@
 # Datasets are not redistributed
 data/
 
-# Intermediate predictions and run logs
+# Intermediate predictions and script output
 experiments/p1_main/cache/
 experiments/p1_main/logs/
+
+# Generated tables and figures
+paper/
 
 __pycache__/
 *.py[cod]

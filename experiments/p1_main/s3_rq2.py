@@ -1,6 +1,7 @@
-"""Aşama 3 / RQ2: açıklama güvenilirliği (ANALYSIS_PLAN.md §3).
-TreeSHAP (LightGBM), KernelSHAP (MLP), LIME, EBM yerel katkıları, LR doğrusal SHAP.
-Kararlılık, uyum, sadakat (silme/ekleme). Ara sonuçlar cache/ altında; özet results/rq2_results.json."""
+"""Stage 3 / RQ2: reliability of explanations (ANALYSIS_PLAN.md §3).
+TreeSHAP (LightGBM), KernelSHAP (MLP), LIME, EBM local contributions and linear SHAP for LR.
+Stability, agreement and faithfulness (deletion and insertion). Intermediate results in cache/, summary in
+results/rq2_results.json."""
 import os
 import sys
 import time
@@ -132,7 +133,7 @@ for c in DATASETS:
     ebms = []
     for b in range(5):
         # Bootstrap as multinomial weights on unique rows: duplicated rows would leak into EBM's internal
-        # early-stopping validation split and stop early stopping from ever triggering (deviation, see log).
+        # early-stopping validation split and stop early stopping from ever triggering (deviation from the plan, see DEVIATIONS.md).
         ix = rng.integers(0, len(ytr), len(ytr))
         cnt = np.bincount(ix, minlength=len(ytr))
         keep = cnt > 0

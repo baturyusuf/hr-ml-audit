@@ -1,0 +1,478 @@
+{
+ "natural_cosalinc": {
+  "auc_all_features": 0.8005504690731353,
+  "auc_without_cosalinc": 0.8005863951091567,
+  "shap_rank_cosalinc": 3,
+  "univariate_rank_cosalinc": 9,
+  "shap_top5": {
+   "lag_rating": 1.2827,
+   "lvl": 0.5957,
+   "cosalinc": 0.3443,
+   "age": 0.3016,
+   "yratlevl": 0.2842
+  }
+ },
+ "direct": [
+  {
+   "leak_auc": 0.55,
+   "model_auc": 0.8037143836999141,
+   "shap_hit": 0.0,
+   "univariate_hit": 0.0
+  },
+  {
+   "leak_auc": 0.6,
+   "model_auc": 0.8102403273151623,
+   "shap_hit": 0.0,
+   "univariate_hit": 0.0
+  },
+  {
+   "leak_auc": 0.65,
+   "model_auc": 0.8226748939788517,
+   "shap_hit": 1.0,
+   "univariate_hit": 1.0
+  },
+  {
+   "leak_auc": 0.7,
+   "model_auc": 0.8383842266687935,
+   "shap_hit": 1.0,
+   "univariate_hit": 1.0
+  },
+  {
+   "leak_auc": 0.8,
+   "model_auc": 0.8814394804493493,
+   "shap_hit": 1.0,
+   "univariate_hit": 1.0
+  },
+  {
+   "leak_auc": 0.9,
+   "model_auc": 0.9354840689459973,
+   "shap_hit": 1.0,
+   "univariate_hit": 1.0
+  }
+ ],
+ "interaction": [
+  {
+   "flip": 0.1,
+   "model_auc": 0.9237907172232731,
+   "shap_hit": 1.0,
+   "univariate_hit": 0.0
+  },
+  {
+   "flip": 0.2,
+   "model_auc": 0.8757714054006097,
+   "shap_hit": 1.0,
+   "univariate_hit": 0.0
+  },
+  {
+   "flip": 0.3,
+   "model_auc": 0.8350219681091586,
+   "shap_hit": 0.8,
+   "univariate_hit": 0.0
+  },
+  {
+   "flip": 0.4,
+   "model_auc": 0.8090261050556162,
+   "shap_hit": 0.0,
+   "univariate_hit": 0.0
+  }
+ ],
+ "direct_runs": [
+  {
+   "seed": 0,
+   "leak_auc": 0.55,
+   "model_auc": 0.8036222608642332,
+   "shap_rank": 7,
+   "univariate_rank": 8
+  },
+  {
+   "seed": 0,
+   "leak_auc": 0.6,
+   "model_auc": 0.8110396033958167,
+   "shap_rank": 6,
+   "univariate_rank": 5
+  },
+  {
+   "seed": 0,
+   "leak_auc": 0.65,
+   "model_auc": 0.8229556243380388,
+   "shap_rank": 3,
+   "univariate_rank": 2
+  },
+  {
+   "seed": 0,
+   "leak_auc": 0.7,
+   "model_auc": 0.8397037295242886,
+   "shap_rank": 2,
+   "univariate_rank": 2
+  },
+  {
+   "seed": 0,
+   "leak_auc": 0.8,
+   "model_auc": 0.8803924970811137,
+   "shap_rank": 2,
+   "univariate_rank": 1
+  },
+  {
+   "seed": 0,
+   "leak_auc": 0.9,
+   "model_auc": 0.9358120502349105,
+   "shap_rank": 1,
+   "univariate_rank": 1
+  },
+  {
+   "seed": 1,
+   "leak_auc": 0.55,
+   "model_auc": 0.8032265653383975,
+   "shap_rank": 7,
+   "univariate_rank": 8
+  },
+  {
+   "seed": 1,
+   "leak_auc": 0.6,
+   "model_auc": 0.8080685544673882,
+   "shap_rank": 6,
+   "univariate_rank": 5
+  },
+  {
+   "seed": 1,
+   "leak_auc": 0.65,
+   "model_auc": 0.8229923557245199,
+   "shap_rank": 3,
+   "univariate_rank": 2
+  },
+  {
+   "seed": 1,
+   "leak_auc": 0.7,
+   "model_auc": 0.8383397713234215,
+   "shap_rank": 2,
+   "univariate_rank": 2
+  },
+  {
+   "seed": 1,
+   "leak_auc": 0.8,
+   "model_auc": 0.8831835548102639,
+   "shap_rank": 2,
+   "univariate_rank": 1
+  },
+  {
+   "seed": 1,
+   "leak_auc": 0.9,
+   "model_auc": 0.9354717109820476,
+   "shap_rank": 1,
+   "univariate_rank": 1
+  },
+  {
+   "seed": 2,
+   "leak_auc": 0.55,
+   "model_auc": 0.8040123837351643,
+   "shap_rank": 7,
+   "univariate_rank": 7
+  },
+  {
+   "seed": 2,
+   "leak_auc": 0.6,
+   "model_auc": 0.81030604946681,
+   "shap_rank": 4,
+   "univariate_rank": 5
+  },
+  {
+   "seed": 2,
+   "leak_auc": 0.65,
+   "model_auc": 0.8202970513879502,
+   "shap_rank": 3,
+   "univariate_rank": 2
+  },
+  {
+   "seed": 2,
+   "leak_auc": 0.7,
+   "model_auc": 0.840604583440158,
+   "shap_rank": 2,
+   "univariate_rank": 2
+  },
+  {
+   "seed": 2,
+   "leak_auc": 0.8,
+   "model_auc": 0.8812507229640333,
+   "shap_rank": 2,
+   "univariate_rank": 1
+  },
+  {
+   "seed": 2,
+   "leak_auc": 0.9,
+   "model_auc": 0.9341409665449643,
+   "shap_rank": 1,
+   "univariate_rank": 1
+  },
+  {
+   "seed": 3,
+   "leak_auc": 0.55,
+   "model_auc": 0.8026224691815521,
+   "shap_rank": 7,
+   "univariate_rank": 9
+  },
+  {
+   "seed": 3,
+   "leak_auc": 0.6,
+   "model_auc": 0.8107398093729908,
+   "shap_rank": 6,
+   "univariate_rank": 5
+  },
+  {
+   "seed": 3,
+   "leak_auc": 0.65,
+   "model_auc": 0.8230582833793882,
+   "shap_rank": 3,
+   "univariate_rank": 2
+  },
+  {
+   "seed": 3,
+   "leak_auc": 0.7,
+   "model_auc": 0.8366337798566558,
+   "shap_rank": 2,
+   "univariate_rank": 2
+  },
+  {
+   "seed": 3,
+   "leak_auc": 0.8,
+   "model_auc": 0.8806914302120689,
+   "shap_rank": 2,
+   "univariate_rank": 1
+  },
+  {
+   "seed": 3,
+   "leak_auc": 0.9,
+   "model_auc": 0.9325277477483882,
+   "shap_rank": 1,
+   "univariate_rank": 1
+  },
+  {
+   "seed": 4,
+   "leak_auc": 0.55,
+   "model_auc": 0.8050882393802231,
+   "shap_rank": 7,
+   "univariate_rank": 8
+  },
+  {
+   "seed": 4,
+   "leak_auc": 0.6,
+   "model_auc": 0.8110476198728057,
+   "shap_rank": 6,
+   "univariate_rank": 5
+  },
+  {
+   "seed": 4,
+   "leak_auc": 0.65,
+   "model_auc": 0.8240711550643622,
+   "shap_rank": 3,
+   "univariate_rank": 2
+  },
+  {
+   "seed": 4,
+   "leak_auc": 0.7,
+   "model_auc": 0.836639269199444,
+   "shap_rank": 2,
+   "univariate_rank": 2
+  },
+  {
+   "seed": 4,
+   "leak_auc": 0.8,
+   "model_auc": 0.8816791971792665,
+   "shap_rank": 2,
+   "univariate_rank": 1
+  },
+  {
+   "seed": 4,
+   "leak_auc": 0.9,
+   "model_auc": 0.9394678692196757,
+   "shap_rank": 1,
+   "univariate_rank": 1
+  }
+ ],
+ "interaction_runs": [
+  {
+   "seed": 0,
+   "flip": 0.4,
+   "model_auc": 0.8063296547145993,
+   "shap_rank_A": 8,
+   "shap_rank_B": 9,
+   "univariate_rank_A": 23,
+   "univariate_rank_B": 11
+  },
+  {
+   "seed": 0,
+   "flip": 0.3,
+   "model_auc": 0.8334340391683955,
+   "shap_rank_A": 5,
+   "shap_rank_B": 4,
+   "univariate_rank_A": 23,
+   "univariate_rank_B": 20
+  },
+  {
+   "seed": 0,
+   "flip": 0.2,
+   "model_auc": 0.877667635456985,
+   "shap_rank_A": 4,
+   "shap_rank_B": 3,
+   "univariate_rank_A": 23,
+   "univariate_rank_B": 17
+  },
+  {
+   "seed": 0,
+   "flip": 0.1,
+   "model_auc": 0.9221875384624272,
+   "shap_rank_A": 3,
+   "shap_rank_B": 2,
+   "univariate_rank_A": 20,
+   "univariate_rank_B": 23
+  },
+  {
+   "seed": 1,
+   "flip": 0.4,
+   "model_auc": 0.8084979914004122,
+   "shap_rank_A": 9,
+   "shap_rank_B": 8,
+   "univariate_rank_A": 14,
+   "univariate_rank_B": 13
+  },
+  {
+   "seed": 1,
+   "flip": 0.3,
+   "model_auc": 0.8367207299355912,
+   "shap_rank_A": 5,
+   "shap_rank_B": 3,
+   "univariate_rank_A": 22,
+   "univariate_rank_B": 13
+  },
+  {
+   "seed": 1,
+   "flip": 0.2,
+   "model_auc": 0.8753940477973091,
+   "shap_rank_A": 4,
+   "shap_rank_B": 3,
+   "univariate_rank_A": 22,
+   "univariate_rank_B": 23
+  },
+  {
+   "seed": 1,
+   "flip": 0.1,
+   "model_auc": 0.9239925232374154,
+   "shap_rank_A": 2,
+   "shap_rank_B": 3,
+   "univariate_rank_A": 15,
+   "univariate_rank_B": 24
+  },
+  {
+   "seed": 2,
+   "flip": 0.4,
+   "model_auc": 0.8094115180148936,
+   "shap_rank_A": 8,
+   "shap_rank_B": 9,
+   "univariate_rank_A": 23,
+   "univariate_rank_B": 22
+  },
+  {
+   "seed": 2,
+   "flip": 0.3,
+   "model_auc": 0.8349087469428156,
+   "shap_rank_A": 4,
+   "shap_rank_B": 3,
+   "univariate_rank_A": 23,
+   "univariate_rank_B": 21
+  },
+  {
+   "seed": 2,
+   "flip": 0.2,
+   "model_auc": 0.8744401981184348,
+   "shap_rank_A": 4,
+   "shap_rank_B": 3,
+   "univariate_rank_A": 17,
+   "univariate_rank_B": 23
+  },
+  {
+   "seed": 2,
+   "flip": 0.1,
+   "model_auc": 0.9239988549582705,
+   "shap_rank_A": 2,
+   "shap_rank_B": 3,
+   "univariate_rank_A": 17,
+   "univariate_rank_B": 21
+  },
+  {
+   "seed": 3,
+   "flip": 0.4,
+   "model_auc": 0.810420835049563,
+   "shap_rank_A": 9,
+   "shap_rank_B": 8,
+   "univariate_rank_A": 23,
+   "univariate_rank_B": 21
+  },
+  {
+   "seed": 3,
+   "flip": 0.3,
+   "model_auc": 0.8346162658724394,
+   "shap_rank_A": 6,
+   "shap_rank_B": 4,
+   "univariate_rank_A": 23,
+   "univariate_rank_B": 11
+  },
+  {
+   "seed": 3,
+   "flip": 0.2,
+   "model_auc": 0.8777130220466816,
+   "shap_rank_A": 3,
+   "shap_rank_B": 4,
+   "univariate_rank_A": 22,
+   "univariate_rank_B": 20
+  },
+  {
+   "seed": 3,
+   "flip": 0.1,
+   "model_auc": 0.9253023100487446,
+   "shap_rank_A": 2,
+   "shap_rank_B": 3,
+   "univariate_rank_A": 20,
+   "univariate_rank_B": 17
+  },
+  {
+   "seed": 4,
+   "flip": 0.4,
+   "model_auc": 0.8104705260986127,
+   "shap_rank_A": 9,
+   "shap_rank_B": 8,
+   "univariate_rank_A": 13,
+   "univariate_rank_B": 21
+  },
+  {
+   "seed": 4,
+   "flip": 0.3,
+   "model_auc": 0.8354300586265513,
+   "shap_rank_A": 4,
+   "shap_rank_B": 3,
+   "univariate_rank_A": 23,
+   "univariate_rank_B": 15
+  },
+  {
+   "seed": 4,
+   "flip": 0.2,
+   "model_auc": 0.8736421235836384,
+   "shap_rank_A": 4,
+   "shap_rank_B": 3,
+   "univariate_rank_A": 20,
+   "univariate_rank_B": 21
+  },
+  {
+   "seed": 4,
+   "flip": 0.1,
+   "model_auc": 0.9234723594095074,
+   "shap_rank_A": 3,
+   "shap_rank_B": 2,
+   "univariate_rank_A": 17,
+   "univariate_rank_B": 23
+  }
+ ],
+ "criterion": {
+  "direct_leak": false,
+  "interaction_leak": true,
+  "result": "partial"
+ }
+}

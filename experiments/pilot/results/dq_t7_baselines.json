@@ -1,0 +1,359 @@
+{
+ "runs": [
+  {
+   "setting": "R_real_defect",
+   "case": "featuresAbs_0",
+   "k": 5,
+   "n_culprits": 10,
+   "culprits": [
+    "percAtingimentoMoeda_1",
+    "resultadoMoeda_1",
+    "perc_faltas_consecutivas_historico",
+    "num_colab_atributoPrimario",
+    "result_value_34",
+    "qtdDias_acesso_Robbyson_historica",
+    "totalTrabalhado",
+    "percAtingimentoMoeda_7",
+    "result_group_34",
+    "percAtingimentoMoeda_3"
+   ],
+   "auc": 0.5593740299515542,
+   "shap_shift": 0.8,
+   "shap_excess_shift": 0.8,
+   "explanation_shift": 0.2,
+   "ks": 0.0,
+   "ks_x_importance": 0.4,
+   "psi_x_importance": 0.4,
+   "adversarial": 0.0
+  },
+  {
+   "setting": "R_real_defect",
+   "case": "featuresAbs_1",
+   "k": 5,
+   "n_culprits": 18,
+   "culprits": [
+    "percAtingimentoMoeda_1",
+    "result_Avg_Primary_Attribute_9",
+    "percentual_abs_historico",
+    "result_value_34",
+    "result_value_10",
+    "score_humor_atributoPrimario",
+    "resultadoMoeda_1",
+    "result_Avg_Primary_Attribute_25",
+    "perc_faltas_consecutivas_historico",
+    "abs_quinta_historico"
+   ],
+   "auc": 0.4420230031770667,
+   "shap_shift": 0.4,
+   "shap_excess_shift": 0.4,
+   "explanation_shift": 0.0,
+   "ks": 0.0,
+   "ks_x_importance": 0.6,
+   "psi_x_importance": 0.6,
+   "adversarial": 0.0
+  },
+  {
+   "setting": "R_real_defect",
+   "case": "featuresAbs_2",
+   "k": 5,
+   "n_culprits": 13,
+   "culprits": [
+    "percAtingimentoMoeda_1",
+    "resultadoMoeda_1",
+    "result_Avg_Primary_Attribute_10",
+    "resultadoMoeda_6",
+    "result_value_34",
+    "result_Avg_Primary_Attribute_25",
+    "qtdDias_acesso_robbyson",
+    "percAtingimentoMoeda_6",
+    "result_value_25",
+    "resultadoMoeda_8"
+   ],
+   "auc": 0.5626053244584068,
+   "shap_shift": 0.2,
+   "shap_excess_shift": 0.4,
+   "explanation_shift": 0.0,
+   "ks": 0.2,
+   "ks_x_importance": 0.4,
+   "psi_x_importance": 0.0,
+   "adversarial": 0.0
+  },
+  {
+   "setting": "R_real_defect",
+   "case": "featuresAbs_3",
+   "k": 5,
+   "n_culprits": 17,
+   "culprits": [
+    "percAtingimentoMoeda_1",
+    "tempo_empresa",
+    "resultadoMoeda_1",
+    "numero_mensagens_naoautomaticas",
+    "resultadoMoeda_2",
+    "percAtingimentoMoeda_3",
+    "tempo_no_atributoPrimario",
+    "resultadoMoeda_7",
+    "totalTrabalhado",
+    "result_value_10"
+   ],
+   "auc": 0.5024134176161676,
+   "shap_shift": 0.6,
+   "shap_excess_shift": 0.6,
+   "explanation_shift": 0.0,
+   "ks": 0.2,
+   "ks_x_importance": 0.6,
+   "psi_x_importance": 0.6,
+   "adversarial": 0.0
+  },
+  {
+   "setting": "B_bgh_injected",
+   "case": "BGH/repetition0",
+   "k": 3,
+   "culprits": [
+    "f_FOREIGN",
+    "lvl",
+    "lag_rating"
+   ],
+   "auc_drop": 0.16383335118064002,
+   "shap_shift": 0.6666666666666666,
+   "shap_excess_shift": 0.3333333333333333,
+   "explanation_shift": 0.6666666666666666,
+   "ks": 0.3333333333333333,
+   "ks_x_importance": 0.3333333333333333,
+   "psi_x_importance": 0.6666666666666666,
+   "adversarial": 0.3333333333333333
+  },
+  {
+   "setting": "B_bgh_injected",
+   "case": "BGH/repetition1",
+   "k": 3,
+   "culprits": [
+    "f_FINANCE",
+    "f_GENL__MGT_",
+    "year"
+   ],
+   "auc_drop": 0.01210112195131341,
+   "shap_shift": 0.3333333333333333,
+   "shap_excess_shift": 0.6666666666666666,
+   "explanation_shift": 0.6666666666666666,
+   "ks": 0.3333333333333333,
+   "ks_x_importance": 0.3333333333333333,
+   "psi_x_importance": 0.0,
+   "adversarial": 0.3333333333333333
+  },
+  {
+   "setting": "B_bgh_injected",
+   "case": "BGH/repetition2",
+   "k": 3,
+   "culprits": [
+    "age",
+    "year",
+    "f_FINANCE"
+   ],
+   "auc_drop": 0.019024451402672393,
+   "shap_shift": 0.6666666666666666,
+   "shap_excess_shift": 1.0,
+   "explanation_shift": 0.6666666666666666,
+   "ks": 0.6666666666666666,
+   "ks_x_importance": 0.6666666666666666,
+   "psi_x_importance": 0.3333333333333333,
+   "adversarial": 0.6666666666666666
+  },
+  {
+   "setting": "B_bgh_injected",
+   "case": "BGH/repetition3",
+   "k": 3,
+   "culprits": [
+    "lvl",
+    "cosalinc",
+    "f_HUMAN_RES_"
+   ],
+   "auc_drop": 0.03579990147694245,
+   "shap_shift": 0.6666666666666666,
+   "shap_excess_shift": 0.3333333333333333,
+   "explanation_shift": 0.6666666666666666,
+   "ks": 0.6666666666666666,
+   "ks_x_importance": 0.6666666666666666,
+   "psi_x_importance": 0.3333333333333333,
+   "adversarial": 0.6666666666666666
+  },
+  {
+   "setting": "B_bgh_injected",
+   "case": "BGH/repetition4",
+   "k": 3,
+   "culprits": [
+    "f_OTH__STAFF",
+    "lvl",
+    "f_GENL__MGT_"
+   ],
+   "auc_drop": 0.04694391531993558,
+   "shap_shift": 0.3333333333333333,
+   "shap_excess_shift": 0.6666666666666666,
+   "explanation_shift": 0.3333333333333333,
+   "ks": 0.3333333333333333,
+   "ks_x_importance": 0.3333333333333333,
+   "psi_x_importance": 0.3333333333333333,
+   "adversarial": 0.3333333333333333
+  },
+  {
+   "setting": "G_g1_injected",
+   "case": "grupoG1PeriodoBinario_0/repetition0",
+   "k": 3,
+   "culprits": [
+    "resultadoMoeda_3",
+    "resultadoMoeda_4",
+    "cidade_trabalho_SP"
+   ],
+   "auc_drop": 0.010003002178487597,
+   "shap_shift": 0.3333333333333333,
+   "shap_excess_shift": 0.6666666666666666,
+   "explanation_shift": 0.3333333333333333,
+   "ks": 0.6666666666666666,
+   "ks_x_importance": 0.6666666666666666,
+   "psi_x_importance": 0.6666666666666666,
+   "adversarial": 0.6666666666666666
+  },
+  {
+   "setting": "G_g1_injected",
+   "case": "grupoG1PeriodoBinario_0/repetition1",
+   "k": 3,
+   "culprits": [
+    "tempo_empresa",
+    "cidade_trabalho_SP",
+    "percAtingimentoMoeda_8"
+   ],
+   "auc_drop": 0.010781048277034744,
+   "shap_shift": 0.6666666666666666,
+   "shap_excess_shift": 1.0,
+   "explanation_shift": 0.6666666666666666,
+   "ks": 0.6666666666666666,
+   "ks_x_importance": 0.6666666666666666,
+   "psi_x_importance": 0.6666666666666666,
+   "adversarial": 0.6666666666666666
+  },
+  {
+   "setting": "G_g1_injected",
+   "case": "grupoG1PeriodoBinario_1/repetition0",
+   "k": 3,
+   "culprits": [
+    "escolaridade_Ensino_m_dio_completo",
+    "percAtingimentoMoeda_2",
+    "percAtingimentoMoeda_1"
+   ],
+   "auc_drop": 0.02461841036988688,
+   "shap_shift": 0.6666666666666666,
+   "shap_excess_shift": 0.6666666666666666,
+   "explanation_shift": 1.0,
+   "ks": 1.0,
+   "ks_x_importance": 0.6666666666666666,
+   "psi_x_importance": 0.6666666666666666,
+   "adversarial": 1.0
+  },
+  {
+   "setting": "G_g1_injected",
+   "case": "grupoG1PeriodoBinario_1/repetition1",
+   "k": 3,
+   "culprits": [
+    "percAtingimentoMoeda_6",
+    "percAtingimentoMoeda_2",
+    "percAtingimentoMoeda_1"
+   ],
+   "auc_drop": 0.025047069827535795,
+   "shap_shift": 0.6666666666666666,
+   "shap_excess_shift": 1.0,
+   "explanation_shift": 1.0,
+   "ks": 1.0,
+   "ks_x_importance": 1.0,
+   "psi_x_importance": 1.0,
+   "adversarial": 1.0
+  },
+  {
+   "setting": "G_g1_injected",
+   "case": "grupoG1PeriodoBinario_2/repetition0",
+   "k": 3,
+   "culprits": [
+    "totalTrabalhado",
+    "percAtingimentoMoeda_2",
+    "percAtingimentoMoeda_1"
+   ],
+   "auc_drop": 0.038938886495962,
+   "shap_shift": 1.0,
+   "shap_excess_shift": 1.0,
+   "explanation_shift": 0.6666666666666666,
+   "ks": 1.0,
+   "ks_x_importance": 0.6666666666666666,
+   "psi_x_importance": 1.0,
+   "adversarial": 0.6666666666666666
+  },
+  {
+   "setting": "G_g1_injected",
+   "case": "grupoG1PeriodoBinario_2/repetition1",
+   "k": 3,
+   "culprits": [
+    "percAtingimentoMoeda_7",
+    "tempo_empresa",
+    "resultadoMoeda_3"
+   ],
+   "auc_drop": 0.013201318737418921,
+   "shap_shift": 0.6666666666666666,
+   "shap_excess_shift": 1.0,
+   "explanation_shift": 0.3333333333333333,
+   "ks": 1.0,
+   "ks_x_importance": 0.6666666666666666,
+   "psi_x_importance": 1.0,
+   "adversarial": 1.0
+  }
+ ],
+ "mean_precision": {
+  "B_bgh_injected": {
+   "shap_shift": 0.5333,
+   "shap_excess_shift": 0.6,
+   "explanation_shift": 0.6,
+   "ks": 0.4667,
+   "ks_x_importance": 0.4667,
+   "psi_x_importance": 0.3333,
+   "adversarial": 0.4667
+  },
+  "G_g1_injected": {
+   "shap_shift": 0.6667,
+   "shap_excess_shift": 0.8889,
+   "explanation_shift": 0.6667,
+   "ks": 0.8889,
+   "ks_x_importance": 0.7222,
+   "psi_x_importance": 0.8333,
+   "adversarial": 0.8333
+  },
+  "R_real_defect": {
+   "shap_shift": 0.5,
+   "shap_excess_shift": 0.55,
+   "explanation_shift": 0.05,
+   "ks": 0.1,
+   "ks_x_importance": 0.5,
+   "psi_x_importance": 0.4,
+   "adversarial": 0.0
+  }
+ },
+ "best_non_xai": {
+  "B_bgh_injected": "ks",
+  "G_g1_injected": "ks",
+  "R_real_defect": "ks_x_importance"
+ },
+ "criterion": {
+  "margin_over_best_non_xai": {
+   "shap_shift": {
+    "B_bgh_injected": 0.067,
+    "G_g1_injected": -0.222,
+    "R_real_defect": 0.0
+   },
+   "shap_excess_shift": {
+    "B_bgh_injected": 0.133,
+    "G_g1_injected": 0.0,
+    "R_real_defect": 0.05
+   }
+  },
+  "settings_passed": {
+   "shap_shift": 0,
+   "shap_excess_shift": 0
+  },
+  "result": "fail"
+ }
+}

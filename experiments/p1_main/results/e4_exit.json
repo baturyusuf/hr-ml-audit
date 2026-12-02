@@ -1,5 +1,5 @@
 {
- "note": "Keşif amaçlı; ön kayıtta yok.",
+ "note": "Exploratory; not pre-registered.",
  "n_train": 19683,
  "n_test": 11991,
  "pos_rate_train": 0.08072956358278717,

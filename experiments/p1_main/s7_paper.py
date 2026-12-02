@@ -1,5 +1,5 @@
-"""Aşama 7: makale tabloları (paper/tables, Markdown + CSV) ve şekilleri (paper/figures, PNG + PDF).
-Her sayı results/*.json dosyalarından okunur."""
+"""Stage 7: result tables (paper/tables, Markdown and CSV) and working figures (paper/figures, PNG and PDF).
+Every number is read from results/*.json. Figures 1-6 of the article are drawn by s8_article_figures.py."""
 import json
 import os
 import sys
@@ -182,7 +182,7 @@ if b:
     for s, v in b["splits"].items():
         rows.append({"Split": s, "Collapsed AUC": v["auc_collapsed"], "True culprits": v["n_truth"],
                      **{f"P@k {m}": v["precision_at_k"][m] for m in meths}})
-    table(pd.DataFrame(rows), "t7_rq3b_precision", "Table 7. Localising the real 2020 defect: precision@k by method.", 2)
+    table(pd.DataFrame(rows), "t7_rq3b_precision", "Table 7. Localising the 2020 train–test mismatch: precision@k by method.", 2)
     rows = [{"Split": s, **{m: v["repair_gain_top5"][m] for m in meths}} for s, v in b["splits"].items()]
     table(pd.DataFrame(rows), "t8_rq3b_repair", "Table 8. AUC gain after dropping each method's top-5 features and retraining.")
     lab = {"shap_shift": "SHAP shift", "explanation_shift": "Explanation Shift", "ks": "KS", "ks_x_imp": "KS × importance",

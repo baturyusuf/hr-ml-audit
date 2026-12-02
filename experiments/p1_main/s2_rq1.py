@@ -1,5 +1,5 @@
-"""Aşama 2 / RQ1: doğruluk ve yorumlanabilirliğin bedeli (ANALYSIS_PLAN.md §2).
-Bölümler kaldığı yerden devam eder: ayarlar results/rq1_params.json, tahminler cache/ altında."""
+"""Stage 2 / RQ1: accuracy and the price of interpretability (ANALYSIS_PLAN.md §2).
+Sections resume where they stopped: tuned settings in results/rq1_params.json, predictions in cache/."""
 import os
 import sys
 import time

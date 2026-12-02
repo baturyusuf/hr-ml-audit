@@ -1,5 +1,5 @@
-"""KEŞİF AMAÇLI E4: BGH'de bir yıl içinde şirketten ayrılma (yrtoquit == 1). EXPLORATORY_PLAN.md.
-Eğitim ≤ 1983 (1984 boşluk), test 1985–87; ayar: iç eğitim ≤ 1982, doğrulama 1983; Optuna 15 deneme."""
+"""Exploratory analysis E4: exit from the firm within one year on BGH (yrtoquit == 1), see EXPLORATORY_PLAN.md.
+Training ≤ 1983 (1984 is a gap year), test 1985–87; tuning: inner training ≤ 1982, validation 1983; 15 Optuna trials."""
 import os
 import sys
 import time
@@ -30,7 +30,7 @@ X = dedupe(pd.concat([X, pd.get_dummies(d["function"], prefix="f", dtype=float)]
 yr = d.year.astype(int).to_numpy()
 tr, te, inn, val = yr <= 83, yr >= 85, yr <= 82, yr == 83
 log(f"E4 exit: n={len(y)} pos={y.mean():.3f}; train {tr.sum()} (pos {y[tr].mean():.3f}) test {te.sum()} (pos {y[te].mean():.3f})")
-res = {"note": "Keşif amaçlı; ön kayıtta yok.", "n_train": int(tr.sum()), "n_test": int(te.sum()),
+res = {"note": "Exploratory; not pre-registered.", "n_train": int(tr.sum()), "n_test": int(te.sum()),
        "pos_rate_train": float(y[tr].mean()), "pos_rate_test": float(y[te].mean()), "models": {}, "params": {}}
 P = {}
 for name in MODELS:

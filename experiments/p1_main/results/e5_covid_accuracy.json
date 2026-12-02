@@ -1,5 +1,5 @@
 {
- "note": "Keşif amaçlı; ön kayıtta yok.",
+ "note": "Exploratory; not pre-registered.",
  "test": {
   "LR": {
    "auc": 0.8208028690864884,

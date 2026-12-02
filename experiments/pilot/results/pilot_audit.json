@@ -1,0 +1,163 @@
+{
+ "data": {
+  "bgh": {
+   "n_train": 23560,
+   "n_test": 16293,
+   "n_features": 22,
+   "test_positive_rate": 0.2842938685324986
+  },
+  "cc": {
+   "n_train": 30000,
+   "n_test": 18326,
+   "n_features": 250,
+   "test_positive_rate": 0.709592928080323
+  }
+ },
+ "A": {
+  "auc": {
+   "bgh": {
+    "LR": 0.7729183949302393,
+    "LightGBM": 0.8005504690731353,
+    "MLP": 0.7808737023119594,
+    "EBM": 0.7954831299258753
+   },
+   "cc": {
+    "LR": 0.9010067118942733,
+    "LightGBM": 0.9176255613426147,
+    "MLP": 0.8933752901862013,
+    "EBM": 0.9125857525294157
+   }
+  },
+  "A1_best_auc_at_least_0.78_on_both": true,
+  "A2_ebm_within_0.02_of_lightgbm_on_one": true,
+  "pass": true
+ },
+ "B": {
+  "kendall_w_global_shap_5_seeds": 0.9956634669678148,
+  "treeshap_local_top5_jaccard_across_seeds": 0.8614285714285714,
+  "lime_local_top5_jaccard_across_reruns": 0.3931349206349206,
+  "treeshap_vs_lime_top5_jaccard": 0.34789682539682537,
+  "treeshap_vs_lime_kendall_tau": 0.2254669078989209,
+  "B1_w_at_least_0.8": true,
+  "B2_lime_vs_treeshap_stability_differs_by_0.10": true,
+  "pass": true
+ },
+ "D": {
+  "by_dataset": {
+   "bgh": {
+    "coverage": 0.8490762904314736,
+    "mean_set_size": 1.2773583747621677,
+    "ece_raw": 0.22324707871719895,
+    "ece_isotonic": 0.045902052463640174,
+    "auc": 0.7633961254904121
+   },
+   "cc": {
+    "coverage": 0.9130197533558878,
+    "mean_set_size": 1.1439484884863036,
+    "ece_raw": 0.016770993615907243,
+    "ece_isotonic": 0.022192260741477517,
+    "auc": 0.9152322657116689
+   }
+  },
+  "D1_coverage_at_least_0.87_on_both": false,
+  "D2_isotonic_ece_at_most_0.05_on_both": true,
+  "pass": false
+ },
+ "C": {
+  "by_group": {
+   "bgh/gender_female_vs_male": {
+    "DP": 0.029077169491622368,
+    "EO": -0.04532984560418518,
+    "DP_ci95": [
+     0.01563252420566224,
+     0.04255846176737008
+    ],
+    "EO_ci95": [
+     -0.0742860970219287,
+     -0.017354309203754095
+    ],
+    "significant": {
+     "DP": false,
+     "EO": true
+    },
+    "log_odds_gap": 0.2751307275501762,
+    "top3_share_of_gap": 0.03500203029072969,
+    "top3_features": [
+     "lvl",
+     "yratlevl",
+     "lag_rating"
+    ],
+    "n_group1": 6027,
+    "n_group0": 10266
+   },
+   "bgh/race_white_vs_nonwhite": {
+    "DP": 0.15468362075916003,
+    "EO": 0.2163126361655774,
+    "DP_ci95": [
+     0.13817316522449757,
+     0.1704134124190539
+    ],
+    "EO_ci95": [
+     0.17024982137328917,
+     0.25978285677769797
+    ],
+    "significant": {
+     "DP": true,
+     "EO": true
+    },
+    "log_odds_gap": 0.6016073171272195,
+    "top3_share_of_gap": 1.1874020659721012,
+    "top3_features": [
+     "lvl",
+     "white",
+     "lag_rating"
+    ],
+    "n_group1": 13746,
+    "n_group0": 2512
+   },
+   "cc/gender_female_vs_male": {
+    "DP": -0.01068364272474065,
+    "EO": -0.009656446585557865,
+    "DP_ci95": [
+     -0.02639608567705228,
+     0.0035875682876136297
+    ],
+    "EO_ci95": [
+     -0.022757049130362198,
+     0.003760283425425551
+    ],
+    "significant": {
+     "DP": false,
+     "EO": false
+    },
+    "log_odds_gap": -0.07265617306928415,
+    "top3_share_of_gap": 1.1413894236487456,
+    "top3_features": [
+     "perc_abs_periodo1",
+     "sexo_F",
+     "perc_abs_periodo2"
+    ],
+    "n_group1": 13003,
+    "n_group0": 5323
+   }
+  },
+  "C3": {
+   "group": "bgh/race_white_vs_nonwhite",
+   "model": "trained without the calibration period",
+   "eo_single_threshold": 0.015659041394335604,
+   "eo_group_thresholds": -0.05961328976034863,
+   "balanced_accuracy_single": 0.7188782232260493,
+   "balanced_accuracy_grouped": 0.7181625872552149
+  },
+  "C1_significant_gap": true,
+  "C2_top3_features_carry_half_of_gap": true,
+  "C3_group_thresholds_halve_eo": false,
+  "pass": true
+ },
+ "summary": {
+  "A": true,
+  "B": true,
+  "C": true,
+  "D": false
+ }
+}

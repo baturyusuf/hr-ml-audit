@@ -1,4 +1,4 @@
-"""Aşama 0: veri kontrolü. BGH yıllık özetleri, çağrı merkezi haftalık özetleri ve haftalık ölü değişkenler."""
+"""Stage 0: data audit. Yearly BGH summaries, weekly call-centre summaries and constant ("dead") features per week."""
 import os
 import sys
 
@@ -38,7 +38,7 @@ for s in ["2020", "2019"]:
     for w, v in info.items():
         log(f"   {w}: {v}")
 
-# hazır test dosyaları (yalnızca veri kalitesi bölümü için)
+# ready-made test files (used only in the data-quality analysis)
 q = {}
 for stem in ["grupoG1PeriodoBinario", "grupoG1PeriodoBinario_0", "grupoG1PeriodoBinario_1", "grupoG1PeriodoBinario_2",
              "featuresAbs", "featuresAbs_0", "featuresAbs_1", "featuresAbs_2", "featuresAbs_3"]:

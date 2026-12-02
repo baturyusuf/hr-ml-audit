@@ -1,4 +1,5 @@
-"""KEŞİF AMAÇLI E1: terfi kararlarında (D2) grup farkları. RQ4 yöntemiyle aynı (EXPLORATORY_PLAN.md)."""
+"""Exploratory analysis E1: group gaps in next-year promotion predictions (D2), with the RQ4 method
+(EXPLORATORY_PLAN.md)."""
 import os
 import sys
 import warnings
@@ -54,7 +55,7 @@ last = D["ptr"] == 83
 pl, yl = m.predict_proba(Xtr[last])[:, 1], ytr[last]
 Gl = grp(Xtr[last].reset_index(drop=True))
 Gt = grp(Xtr)
-res = {"note": "Keşif amaçlı; ön kayıtta yok.", "auc": float(roc_auc_score(yte, p)), "selection_rate": float(yh.mean()),
+res = {"note": "Exploratory; not pre-registered.", "auc": float(roc_auc_score(yte, p)), "selection_rate": float(yh.mean()),
        "test_base_rate": float(yte.mean()), "groups": {}}
 for i, (g, (g1, g0, prot)) in enumerate(grp(Xte).items()):
     diff = pd.Series(sv[g1].mean(0) - sv[g0].mean(0), fts)

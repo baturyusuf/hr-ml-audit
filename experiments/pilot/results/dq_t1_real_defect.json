@@ -1,0 +1,418 @@
+{
+ "splits": {
+  "featuresAbs_0": {
+   "n_train": 60000,
+   "n_test": 17428,
+   "n_features": 314,
+   "auc_lightgbm": 0.5593740299515542,
+   "auc_lr": 0.7454704726107718,
+   "n_features_constant_in_test": 86,
+   "retrain_auc_after_dropping_top_k": {
+    "shap_shift": {
+     "0": 0.5593740299515542,
+     "1": 0.7229577181475454,
+     "2": 0.7346791283242378,
+     "3": 0.773971780648361,
+     "5": 0.80754151841524,
+     "10": 0.7968559202057427,
+     "20": 0.8000363928560341
+    },
+    "input_ks": {
+     "0": 0.5593740299515542,
+     "1": 0.5593740299515542,
+     "2": 0.6113625122911639,
+     "3": 0.5882043699712359,
+     "5": 0.6040901051522884,
+     "10": 0.6598252596097882,
+     "20": 0.5728004387225655
+    },
+    "adversarial": {
+     "0": 0.5593740299515542,
+     "1": 0.5593740299515542,
+     "2": 0.6113625122911639,
+     "3": 0.6700389959319886,
+     "5": 0.551166971154225,
+     "10": 0.6131473455075167,
+     "20": 0.6061698194258663
+    },
+    "random": {
+     "0": 0.5593740299515542,
+     "1": 0.5593740299515542,
+     "2": 0.6279407109123962,
+     "3": 0.6192465788987898,
+     "5": 0.5813527971732579,
+     "10": 0.6018892594869045,
+     "20": 0.6287494589974029
+    }
+   },
+   "top5": {
+    "shap_shift": {
+     "percAtingimentoMoeda_1": 5.7939,
+     "resultadoMoeda_1": 0.81,
+     "grupoMoeda_1": 0.4938,
+     "qtdDias_acesso_Robbyson_historica": 0.33,
+     "totalTrabalhado": 0.3009
+    },
+    "input_ks": {
+     "avaliacao_dicas_criadas": 1.0,
+     "carga_horaria": 1.0,
+     "ultimo_humor": 1.0,
+     "qtdDias_acesso_robbyson": 1.0,
+     "qtdDias_acesso_Robbyson_historica": 1.0
+    },
+    "adversarial": {
+     "avaliacao_dicas_criadas": 8.7245,
+     "carga_horaria": 1.5756,
+     "horario_humor": 0.2515,
+     "idade_gestor": 0.1089,
+     "media_avaliacao_dicas": 0.0501
+    },
+    "random": {
+     "DDD_13": 0.9988,
+     "classificacao_relativo_34_vazio": 0.9903,
+     "percAtingimentoMoeda_5": 0.9884,
+     "regiao_cpf_6": 0.9818,
+     "grupoMoeda_6": 0.9786
+    }
+   },
+   "shap_shift_top5_train_vs_test_distinct_values": {
+    "percAtingimentoMoeda_1": [
+     10320,
+     1
+    ],
+    "resultadoMoeda_1": [
+     1575,
+     1
+    ],
+    "grupoMoeda_1": [
+     5,
+     1
+    ],
+    "qtdDias_acesso_Robbyson_historica": [
+     121,
+     1
+    ],
+    "totalTrabalhado": [
+     22,
+     1
+    ]
+   }
+  },
+  "featuresAbs_1": {
+   "n_train": 60000,
+   "n_test": 17406,
+   "n_features": 314,
+   "auc_lightgbm": 0.4420230031770667,
+   "auc_lr": 0.7581568583379339,
+   "n_features_constant_in_test": 127,
+   "retrain_auc_after_dropping_top_k": {
+    "shap_shift": {
+     "0": 0.4420230031770667,
+     "1": 0.6819900430581542,
+     "2": 0.6378258298066771,
+     "3": 0.745562401511342,
+     "5": 0.7560485591637416,
+     "10": 0.7370769837799793,
+     "20": 0.7822291638810254
+    },
+    "input_ks": {
+     "0": 0.4420230031770667,
+     "1": 0.5379722554220544,
+     "2": 0.4616705152951194,
+     "3": 0.5449938763741244,
+     "5": 0.5628916803180184,
+     "10": 0.4393605507243762,
+     "20": 0.4913624144722649
+    },
+    "adversarial": {
+     "0": 0.4420230031770667,
+     "1": 0.4420230031770667,
+     "2": 0.573713821183562,
+     "3": 0.5300159714662823,
+     "5": 0.551472647941141,
+     "10": 0.5190481432657752,
+     "20": 0.42544931335819974
+    },
+    "random": {
+     "0": 0.4420230031770667,
+     "1": 0.506702683813366,
+     "2": 0.5477672185449477,
+     "3": 0.5477672185449477,
+     "5": 0.48284656318162766,
+     "10": 0.5332034889491727,
+     "20": 0.537366602983145
+    }
+   },
+   "top5": {
+    "shap_shift": {
+     "percAtingimentoMoeda_1": 5.2184,
+     "perc_abs_atributoN2": 0.526,
+     "semana_do_mes_S22": 0.4708,
+     "qtdDias_acesso_Robbyson_historica": 0.429,
+     "resultadoMoeda_1": 0.2796
+    },
+    "input_ks": {
+     "idade_gestor": 1.0,
+     "horario_humor": 1.0,
+     "media_avaliacao_dicas": 1.0,
+     "num_domingo_trabalhados": 1.0,
+     "totalTrabalhado": 1.0
+    },
+    "adversarial": {
+     "avaliacao_dicas_criadas": 8.7245,
+     "carga_horaria": 1.5756,
+     "horario_humor": 0.2515,
+     "idade_gestor": 0.1089,
+     "media_avaliacao_dicas": 0.0501
+    },
+    "random": {
+     "sexo_M": 0.9993,
+     "grupo_g1_periodo_binario_vazio": 0.998,
+     "DDD_93": 0.9944,
+     "DDD_21": 0.992,
+     "resultadoMoeda_8": 0.9903
+    }
+   },
+   "shap_shift_top5_train_vs_test_distinct_values": {
+    "percAtingimentoMoeda_1": [
+     13745,
+     1
+    ],
+    "perc_abs_atributoN2": [
+     42,
+     8
+    ],
+    "semana_do_mes_S22": [
+     2,
+     1
+    ],
+    "qtdDias_acesso_Robbyson_historica": [
+     121,
+     1
+    ],
+    "resultadoMoeda_1": [
+     2538,
+     1
+    ]
+   }
+  },
+  "featuresAbs_2": {
+   "n_train": 60000,
+   "n_test": 17291,
+   "n_features": 314,
+   "auc_lightgbm": 0.5626053244584068,
+   "auc_lr": 0.7480270669089363,
+   "n_features_constant_in_test": 127,
+   "retrain_auc_after_dropping_top_k": {
+    "shap_shift": {
+     "0": 0.5626053244584068,
+     "1": 0.6945673100242146,
+     "2": 0.7520132595331459,
+     "3": 0.7451231588818289,
+     "5": 0.7403396873130588,
+     "10": 0.7689982936660436,
+     "20": 0.7688737542953724
+    },
+    "input_ks": {
+     "0": 0.5626053244584068,
+     "1": 0.5472810121843686,
+     "2": 0.6085721205925406,
+     "3": 0.6085721205925406,
+     "5": 0.5338555560944851,
+     "10": 0.55829550980458,
+     "20": 0.5487704788057652
+    },
+    "adversarial": {
+     "0": 0.5626053244584068,
+     "1": 0.5626053244584068,
+     "2": 0.6266443518729254,
+     "3": 0.5593851010430775,
+     "5": 0.46831451639983435,
+     "10": 0.5558827946317639,
+     "20": 0.5361216098738533
+    },
+    "random": {
+     "0": 0.5626053244584068,
+     "1": 0.5870016248726779,
+     "2": 0.5704790234098572,
+     "3": 0.5973919954033453,
+     "5": 0.5430612091341102,
+     "10": 0.46817144614290174,
+     "20": 0.5263692645974258
+    }
+   },
+   "top5": {
+    "shap_shift": {
+     "percAtingimentoMoeda_1": 5.2995,
+     "resultadoMoeda_1": 0.4815,
+     "semana_do_mes_S22": 0.3958,
+     "qtdDias_acesso_Robbyson_historica": 0.3923,
+     "totalTrabalhado": 0.3173
+    },
+    "input_ks": {
+     "num_domingo_trabalhados": 1.0,
+     "num_gestor_periodo": 1.0,
+     "numero_dicas_criadas": 1.0,
+     "media_avaliacao_dicas": 1.0,
+     "horario_humor": 1.0
+    },
+    "adversarial": {
+     "avaliacao_dicas_criadas": 8.7245,
+     "carga_horaria": 1.5756,
+     "horario_humor": 0.2515,
+     "idade_gestor": 0.1089,
+     "media_avaliacao_dicas": 0.0501
+    },
+    "random": {
+     "DDD_33": 0.9919,
+     "result_value_9": 0.9873,
+     "flag_telefone_fixo": 0.9834,
+     "regiao_cpf_4": 0.9805,
+     "num_colab_atributoPrimario": 0.98
+    }
+   },
+   "shap_shift_top5_train_vs_test_distinct_values": {
+    "percAtingimentoMoeda_1": [
+     12738,
+     1
+    ],
+    "resultadoMoeda_1": [
+     2420,
+     1
+    ],
+    "semana_do_mes_S22": [
+     2,
+     1
+    ],
+    "qtdDias_acesso_Robbyson_historica": [
+     121,
+     1
+    ],
+    "totalTrabalhado": [
+     22,
+     1
+    ]
+   }
+  },
+  "grupoG1PeriodoBinario_0": {
+   "n_train": 60000,
+   "n_test": 18569,
+   "n_features": 294,
+   "auc_lightgbm": 0.8223064056383307,
+   "auc_lr": 0.8004305752138379,
+   "n_features_constant_in_test": 98,
+   "retrain_auc_after_dropping_top_k": {
+    "shap_shift": {
+     "0": 0.8223064056383307,
+     "1": 0.8135120357459937,
+     "2": 0.8185198711367742,
+     "3": 0.822166685212331,
+     "5": 0.81967004982992,
+     "10": 0.8252285426968138,
+     "20": 0.8267994068021107
+    },
+    "input_ks": {
+     "0": 0.8223064056383307,
+     "1": 0.8185066172661868,
+     "2": 0.8175976114647467,
+     "3": 0.8123697825504392,
+     "5": 0.819956678498581,
+     "10": 0.8197486158971972,
+     "20": 0.8245374149206979
+    },
+    "adversarial": {
+     "0": 0.8223064056383307,
+     "1": 0.8223064056383307,
+     "2": 0.8161642120669041,
+     "3": 0.8161232677270398,
+     "5": 0.8211673592210322,
+     "10": 0.8180648622235156,
+     "20": 0.8056078333569757
+    },
+    "random": {
+     "0": 0.8223064056383307,
+     "1": 0.8234592790006576,
+     "2": 0.8177903351800231,
+     "3": 0.8168968450642525,
+     "5": 0.8175722071966982,
+     "10": 0.8111979245731127,
+     "20": 0.8187878565964857
+    }
+   },
+   "top5": {
+    "shap_shift": {
+     "result_group_34": 0.9028,
+     "perc_abs_periodo1": 0.4032,
+     "qtdDias_acesso_Robbyson_historica": 0.2591,
+     "tempo_no_atributoPrimario": 0.2115,
+     "result_Avg_Primary_Attribute_34": 0.1528
+    },
+    "input_ks": {
+     "media_avaliacao_dicas": 1.0,
+     "idade_gestor": 1.0,
+     "ultimo_humor": 1.0,
+     "num_domingo_trabalhados": 1.0,
+     "numero_dicas_criadas": 1.0
+    },
+    "adversarial": {
+     "avaliacao_dicas_criadas": 8.7019,
+     "carga_horaria": 1.4034,
+     "idade_gestor": 0.4516,
+     "media_avaliacao_dicas": 0.1538,
+     "abs_domingo_historico": 0.0
+    },
+    "random": {
+     "num_compras_avatar": 0.9998,
+     "cidade_trabalho_GV": 0.998,
+     "resultadoMoeda_3": 0.9958,
+     "sentido_trabalho_1_Ocupar_se": 0.9927,
+     "cidade_trabalho_vazio": 0.9879
+    }
+   },
+   "shap_shift_top5_train_vs_test_distinct_values": {
+    "result_group_34": [
+     5,
+     1
+    ],
+    "perc_abs_periodo1": [
+     2373,
+     1
+    ],
+    "qtdDias_acesso_Robbyson_historica": [
+     121,
+     1
+    ],
+    "tempo_no_atributoPrimario": [
+     81,
+     1
+    ],
+    "result_Avg_Primary_Attribute_34": [
+     13148,
+     1
+    ]
+   }
+  }
+ },
+ "criterion": {
+  "collapsed_splits": [
+   "featuresAbs_0",
+   "featuresAbs_1",
+   "featuresAbs_2"
+  ],
+  "per_split": {
+   "featuresAbs_0": {
+    "gain": 0.24816748846368586,
+    "pass": true
+   },
+   "featuresAbs_1": {
+    "gain": 0.31402555598667486,
+    "pass": true
+   },
+   "featuresAbs_2": {
+    "gain": 0.17773436285465194,
+    "pass": true
+   }
+  },
+  "pass": true
+ }
+}

@@ -1,4 +1,4 @@
-"""Aşama 5 / RQ4: adalet (ANALYSIS_PLAN.md §5). Bootstrap yerine koyarak örnekleme ile (B = 1000)."""
+"""Stage 5 / RQ4: fairness (ANALYSIS_PLAN.md §5). Bootstrap resampling with replacement (B = 1000)."""
 import os
 import sys
 import time
