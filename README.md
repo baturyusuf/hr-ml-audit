@@ -63,9 +63,13 @@ Neither dataset is redistributed here.
 
 - **BGH personnel records.** Baker, Gibbs and Holmström, *The Internal Economics of the Firm: Evidence From
   Personnel Data*, Research Data Center of IZA (IDSC), <https://doi.org/10.15185/bgh.1>.
-  - Access is by request and under an academic-use licence that forbids attempts to identify the firm or
-    its employees.
-  - Place the public-use file at `data/bgh_iza/public/BGH data for public use.dta`.
+  - The data were obtained from the IDSC under an academic-use licence that does not permit
+    redistribution and forbids attempts to identify the firm or its employees.
+  - IZA closed its Bonn institute at the end of 2025. At the time of this release the IDSC data repository
+    was offline, and the IZA network is now coordinated by the Luxembourg Institute of Socio-Economic
+    Research (LISER).
+  - Researchers who hold the public-use file should place it at
+    `data/bgh_iza/public/BGH data for public use.dta`.
 - **Call-centre records.** Oliveira, Torres and Moreira (2026), *A machine learning based pipeline for
   predicting performance of call center operators*, Systems and Soft Computing 8:200484,
   <https://doi.org/10.1016/j.sasc.2026.200484>.
