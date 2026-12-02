@@ -1,0 +1,393 @@
+{
+ "splits": {
+  "featuresAbs_0": {
+   "auc_collapsed": 0.5593740299515542,
+   "n_truth": 10,
+   "k": 5,
+   "truth_top": {
+    "percAtingimentoMoeda_1": 0.1628,
+    "resultadoMoeda_1": 0.0681,
+    "perc_faltas_consecutivas_historico": 0.042,
+    "num_colab_atributoPrimario": 0.0398,
+    "result_value_34": 0.0384,
+    "qtdDias_acesso_Robbyson_historica": 0.0165,
+    "totalTrabalhado": 0.0136,
+    "percAtingimentoMoeda_7": 0.0124
+   },
+   "precision_at_k": {
+    "shap_shift": 0.8,
+    "explanation_shift": 0.2,
+    "ks": 0.0,
+    "ks_x_imp": 0.4,
+    "psi_x_imp": 0.4,
+    "adversarial": 0.0,
+    "const_x_imp": 0.4
+   },
+   "repair_gain_top5": {
+    "shap_shift": 0.24816748846368586,
+    "explanation_shift": 0.06535082705760376,
+    "ks": 0.10202293028307408,
+    "ks_x_imp": 0.220297997391257,
+    "psi_x_imp": 0.23285808120866247,
+    "adversarial": 0.028107876458457692,
+    "const_x_imp": 0.220297997391257
+   },
+   "top5": {
+    "shap_shift": [
+     "percAtingimentoMoeda_1",
+     "resultadoMoeda_1",
+     "grupoMoeda_1",
+     "qtdDias_acesso_Robbyson_historica",
+     "totalTrabalhado"
+    ],
+    "explanation_shift": [
+     "numero_dicas_avaliadas",
+     "qtdDias_acesso_Robbyson_historica",
+     "faixa_etaria_gestor_30_45",
+     "grupoMoeda_5",
+     "tempo_empresa_gestor"
+    ],
+    "ks": [
+     "numero_dicas_criadas",
+     "num_gestor_periodo",
+     "numero_dicas_avaliadas",
+     "media_avaliacao_dicas",
+     "idade_gestor"
+    ],
+    "ks_x_imp": [
+     "percAtingimentoMoeda_1",
+     "resultadoMoeda_1",
+     "grupoMoeda_1",
+     "grupo_g1_periodo_binario_vazio",
+     "percAtingimentoMoeda_2"
+    ],
+    "psi_x_imp": [
+     "percAtingimentoMoeda_1",
+     "resultadoMoeda_1",
+     "grupoMoeda_1",
+     "percAtingimentoMoeda_2",
+     "resultadoMoeda_5"
+    ],
+    "adversarial": [
+     "avaliacao_dicas_criadas",
+     "carga_horaria",
+     "idade_gestor",
+     "num_gestor_periodo",
+     "horario_humor"
+    ],
+    "const_x_imp": [
+     "percAtingimentoMoeda_1",
+     "resultadoMoeda_1",
+     "grupoMoeda_1",
+     "grupo_g1_periodo_binario_vazio",
+     "percAtingimentoMoeda_2"
+    ]
+   },
+   "detection": {
+    "prediction_score_psi": 8.139881346747869,
+    "adversarial_auc_halfsplit": 1.0,
+    "n_const_in_test": 86,
+    "total_shap_shift": 11.075213828542546
+   }
+  },
+  "featuresAbs_1": {
+   "auc_collapsed": 0.4420230031770667,
+   "n_truth": 18,
+   "k": 5,
+   "truth_top": {
+    "percAtingimentoMoeda_1": 0.2382,
+    "result_Avg_Primary_Attribute_9": 0.1113,
+    "percentual_abs_historico": 0.0756,
+    "result_value_34": 0.0594,
+    "result_value_10": 0.0415,
+    "score_humor_atributoPrimario": 0.0347,
+    "resultadoMoeda_1": 0.0338,
+    "result_Avg_Primary_Attribute_25": 0.0319
+   },
+   "precision_at_k": {
+    "shap_shift": 0.4,
+    "explanation_shift": 0.0,
+    "ks": 0.0,
+    "ks_x_imp": 0.6,
+    "psi_x_imp": 0.6,
+    "adversarial": 0.0,
+    "const_x_imp": 0.6
+   },
+   "repair_gain_top5": {
+    "shap_shift": 0.31402555598667486,
+    "explanation_shift": 0.05782226965446008,
+    "ks": 0.034339029850317726,
+    "ks_x_imp": 0.26078997644885477,
+    "psi_x_imp": 0.26078997644885477,
+    "adversarial": 0.08943551899882612,
+    "const_x_imp": 0.33018536580564023
+   },
+   "top5": {
+    "shap_shift": [
+     "percAtingimentoMoeda_1",
+     "perc_abs_atributoN2",
+     "semana_do_mes_S22",
+     "qtdDias_acesso_Robbyson_historica",
+     "resultadoMoeda_1"
+    ],
+    "explanation_shift": [
+     "carga_horaria",
+     "num_atributoPrimario_periodo",
+     "numero_dicas_avaliadas",
+     "perc_motivo_humor_familia_historico",
+     "abs_domingo_historico"
+    ],
+    "ks": [
+     "turno_humor_vazio",
+     "num_compras_avatar",
+     "num_compras_beneficio",
+     "num_compras_fisicas",
+     "faixa_etaria_gestor_vazio"
+    ],
+    "ks_x_imp": [
+     "percAtingimentoMoeda_1",
+     "resultadoMoeda_1",
+     "grupoMoeda_1",
+     "percAtingimentoMoeda_2",
+     "perc_abs_atributoN2"
+    ],
+    "psi_x_imp": [
+     "percAtingimentoMoeda_1",
+     "resultadoMoeda_1",
+     "grupoMoeda_1",
+     "percAtingimentoMoeda_2",
+     "perc_abs_atributoN2"
+    ],
+    "adversarial": [
+     "avaliacao_dicas_criadas",
+     "carga_horaria",
+     "horario_humor",
+     "idade_gestor",
+     "abs_domingo_historico"
+    ],
+    "const_x_imp": [
+     "percAtingimentoMoeda_1",
+     "semana_do_mes_S22",
+     "grupoMoeda_1",
+     "resultadoMoeda_1",
+     "percAtingimentoMoeda_2"
+    ]
+   },
+   "detection": {
+    "prediction_score_psi": 7.522545372966851,
+    "adversarial_auc_halfsplit": 1.0,
+    "n_const_in_test": 127,
+    "total_shap_shift": 11.609345393605263
+   }
+  },
+  "featuresAbs_2": {
+   "auc_collapsed": 0.5626053244584068,
+   "n_truth": 13,
+   "k": 5,
+   "truth_top": {
+    "percAtingimentoMoeda_1": 0.204,
+    "resultadoMoeda_1": 0.0463,
+    "result_Avg_Primary_Attribute_10": 0.0233,
+    "resultadoMoeda_6": 0.0225,
+    "result_value_34": 0.0213,
+    "result_Avg_Primary_Attribute_25": 0.0199,
+    "qtdDias_acesso_robbyson": 0.0195,
+    "percAtingimentoMoeda_6": 0.018
+   },
+   "precision_at_k": {
+    "shap_shift": 0.2,
+    "explanation_shift": 0.0,
+    "ks": 0.2,
+    "ks_x_imp": 0.4,
+    "psi_x_imp": 0.0,
+    "adversarial": 0.0,
+    "const_x_imp": 0.4
+   },
+   "repair_gain_top5": {
+    "shap_shift": 0.06429275442347182,
+    "explanation_shift": -0.009424572452656044,
+    "ks": -0.0637517364932847,
+    "ks_x_imp": 0.20018554205329675,
+    "psi_x_imp": -0.03178267747676489,
+    "adversarial": -0.012739828844257173,
+    "const_x_imp": 0.17692456934344702
+   },
+   "top5": {
+    "shap_shift": [
+     "percAtingimentoMoeda_1",
+     "qtdDias_acesso_Robbyson_historica",
+     "semana_do_mes_S22",
+     "grupoMoeda_1",
+     "totalTrabalhado"
+    ],
+    "explanation_shift": [
+     "carga_horaria",
+     "grupoMoeda_1",
+     "grupoMoeda_3",
+     "grupoMoeda_6",
+     "abs_domingo_historico"
+    ],
+    "ks": [
+     "turno_humor_vazio",
+     "sexo_gestor_vazio",
+     "faixa_etaria_gestor_vazio",
+     "grupo_g1_periodo_binario_vazio",
+     "num_compras_fisicas"
+    ],
+    "ks_x_imp": [
+     "percAtingimentoMoeda_1",
+     "resultadoMoeda_1",
+     "grupoMoeda_1",
+     "percAtingimentoMoeda_2",
+     "perc_abs_atributoN2"
+    ],
+    "psi_x_imp": [
+     "num_dias_ultimo_descanso",
+     "perc_abs_periodo1",
+     "percentual_abs_historico",
+     "perc_abs_atributoN2",
+     "perc_faltas_naoConsecutivas_historico"
+    ],
+    "adversarial": [
+     "avaliacao_dicas_criadas",
+     "carga_horaria",
+     "grupoMoeda_1",
+     "grupoMoeda_2",
+     "grupoMoeda_3"
+    ],
+    "const_x_imp": [
+     "percAtingimentoMoeda_1",
+     "semana_do_mes_S22",
+     "resultadoMoeda_1",
+     "grupoMoeda_1",
+     "percAtingimentoMoeda_2"
+    ]
+   },
+   "detection": {
+    "prediction_score_psi": 8.289396330278864,
+    "adversarial_auc_halfsplit": 1.0,
+    "n_const_in_test": 127,
+    "total_shap_shift": 11.48527076827425
+   }
+  },
+  "featuresAbs_3": {
+   "auc_collapsed": 0.5024134176161676,
+   "n_truth": 17,
+   "k": 5,
+   "truth_top": {
+    "percAtingimentoMoeda_1": 0.1921,
+    "tempo_empresa": 0.0435,
+    "resultadoMoeda_1": 0.0411,
+    "numero_mensagens_naoautomaticas": 0.038,
+    "resultadoMoeda_2": 0.0203,
+    "percAtingimentoMoeda_3": 0.0198,
+    "tempo_no_atributoPrimario": 0.0186,
+    "resultadoMoeda_7": 0.0185
+   },
+   "precision_at_k": {
+    "shap_shift": 0.6,
+    "explanation_shift": 0.0,
+    "ks": 0.2,
+    "ks_x_imp": 0.6,
+    "psi_x_imp": 0.6,
+    "adversarial": 0.0,
+    "const_x_imp": 0.6
+   },
+   "repair_gain_top5": {
+    "shap_shift": 0.20497184775843413,
+    "explanation_shift": -0.017487081149210992,
+    "ks": -0.0001763967289433177,
+    "ks_x_imp": 0.2080883818487299,
+    "psi_x_imp": 0.20880558943418503,
+    "adversarial": 0.028828950697899813,
+    "const_x_imp": 0.19454167910881826
+   },
+   "top5": {
+    "shap_shift": [
+     "percAtingimentoMoeda_1",
+     "resultadoMoeda_1",
+     "grupoMoeda_1",
+     "tempo_no_atributoPrimario",
+     "result_value_25"
+    ],
+    "explanation_shift": [
+     "classificacao_relativo_15_acima_da_m_dia",
+     "num_atributoPrimario_periodo",
+     "grupo_g1_periodo_binario_False",
+     "result_value_25",
+     "grupoMoeda_7"
+    ],
+    "ks": [
+     "carga_horaria",
+     "avaliacao_dicas_criadas",
+     "media_avaliacao_dicas",
+     "numero_mensagens_naoautomaticas",
+     "numero_dicas_criadas"
+    ],
+    "ks_x_imp": [
+     "percAtingimentoMoeda_1",
+     "resultadoMoeda_1",
+     "grupoMoeda_1",
+     "numero_mensagens_naoautomaticas",
+     "perc_abs_atributoN2"
+    ],
+    "psi_x_imp": [
+     "percAtingimentoMoeda_1",
+     "resultadoMoeda_1",
+     "numero_mensagens_naoautomaticas",
+     "grupoMoeda_1",
+     "percAtingimentoMoeda_2"
+    ],
+    "adversarial": [
+     "avaliacao_dicas_criadas",
+     "carga_horaria",
+     "horario_humor",
+     "abs_domingo_historico",
+     "abs_quarta_historico"
+    ],
+    "const_x_imp": [
+     "percAtingimentoMoeda_1",
+     "resultadoMoeda_1",
+     "semana_do_mes_S22",
+     "grupoMoeda_1",
+     "numero_mensagens_naoautomaticas"
+    ]
+   },
+   "detection": {
+    "prediction_score_psi": 8.289396330278864,
+    "adversarial_auc_halfsplit": 1.0,
+    "n_const_in_test": 130,
+    "total_shap_shift": 9.330264687368661
+   }
+  }
+ },
+ "criteria": {
+  "K3.1": false,
+  "K3.1_margin_mean": 1.3877787807814457e-17,
+  "K3.1_margin_each": {
+   "featuresAbs_0": 0.4,
+   "featuresAbs_1": -0.19999999999999996,
+   "featuresAbs_2": -0.2,
+   "featuresAbs_3": 0.0
+  },
+  "K3.2": true,
+  "precision_mean": {
+   "shap_shift": 0.5,
+   "explanation_shift": 0.05,
+   "ks": 0.1,
+   "ks_x_imp": 0.5,
+   "psi_x_imp": 0.4,
+   "adversarial": 0.0,
+   "const_x_imp": 0.5
+  },
+  "repair_mean": {
+   "shap_shift": 0.20786441165806666,
+   "explanation_shift": 0.0240653607775492,
+   "ks": 0.018108456727790948,
+   "ks_x_imp": 0.2223404744355346,
+   "psi_x_imp": 0.16766774240373433,
+   "adversarial": 0.033408129327731614,
+   "const_x_imp": 0.23048740291229064
+  }
+ }
+}

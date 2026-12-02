@@ -1,0 +1,574 @@
+{
+ "bgh_top": {
+  "n": 39853,
+  "n_employees": 9789,
+  "p": 22,
+  "pos_rate": 0.31493237648357714,
+  "features": [
+   "age",
+   "edyrs",
+   "lvl",
+   "yratco",
+   "yratlevl",
+   "yratitle",
+   "female",
+   "white",
+   "year",
+   "cosalinc",
+   "lag_rating",
+   "f_",
+   "f_ACCOUNTING",
+   "f_BRANCH_REG",
+   "f_FINANCE",
+   "f_FOREIGN",
+   "f_GENL__MGT_",
+   "f_HUMAN_RES_",
+   "f_LINE",
+   "f_OTH__STAFF",
+   "f_SUBSIDIARY",
+   "f_SUPPORT"
+  ],
+  "missing_share": {
+   "age": 0.0001,
+   "edyrs": 0.0885,
+   "lvl": 0.0215,
+   "yratco": 0.14,
+   "yratlevl": 0.0561,
+   "yratitle": 0.0665,
+   "white": 0.0018,
+   "cosalinc": 0.0003,
+   "lag_rating": 0.3125
+  },
+  "per_year": {
+   "69": {
+    "n": 11,
+    "pos_rate": 0.8182
+   },
+   "70": {
+    "n": 144,
+    "pos_rate": 0.7014
+   },
+   "71": {
+    "n": 280,
+    "pos_rate": 0.6179
+   },
+   "72": {
+    "n": 363,
+    "pos_rate": 0.5895
+   },
+   "73": {
+    "n": 739,
+    "pos_rate": 0.5291
+   },
+   "74": {
+    "n": 1564,
+    "pos_rate": 0.4284
+   },
+   "75": {
+    "n": 2223,
+    "pos_rate": 0.3567
+   },
+   "76": {
+    "n": 2353,
+    "pos_rate": 0.2822
+   },
+   "77": {
+    "n": 2569,
+    "pos_rate": 0.306
+   },
+   "78": {
+    "n": 2640,
+    "pos_rate": 0.333
+   },
+   "79": {
+    "n": 2644,
+    "pos_rate": 0.3551
+   },
+   "80": {
+    "n": 108,
+    "pos_rate": 0.6481
+   },
+   "81": {
+    "n": 175,
+    "pos_rate": 0.6
+   },
+   "82": {
+    "n": 246,
+    "pos_rate": 0.626
+   },
+   "83": {
+    "n": 3624,
+    "pos_rate": 0.2759
+   },
+   "84": {
+    "n": 3877,
+    "pos_rate": 0.2505
+   },
+   "85": {
+    "n": 3854,
+    "pos_rate": 0.2678
+   },
+   "86": {
+    "n": 4184,
+    "pos_rate": 0.2648
+   },
+   "87": {
+    "n": 3953,
+    "pos_rate": 0.2985
+   },
+   "88": {
+    "n": 4302,
+    "pos_rate": 0.305
+   }
+  }
+ },
+ "bgh_promo": {
+  "n": 30370,
+  "n_employees": 7384,
+  "p": 23,
+  "pos_rate": 0.17471188673032598,
+  "features": [
+   "age",
+   "edyrs",
+   "lvl",
+   "yratco",
+   "yratlevl",
+   "yratitle",
+   "female",
+   "white",
+   "year",
+   "cosalinc",
+   "lag_rating",
+   "rating_now",
+   "f_",
+   "f_ACCOUNTING",
+   "f_BRANCH_REG",
+   "f_FINANCE",
+   "f_FOREIGN",
+   "f_GENL__MGT_",
+   "f_HUMAN_RES_",
+   "f_LINE",
+   "f_OTH__STAFF",
+   "f_SUBSIDIARY",
+   "f_SUPPORT"
+  ],
+  "missing_share": {
+   "age": 0.0,
+   "edyrs": 0.0852,
+   "yratco": 0.1601,
+   "yratlevl": 0.039,
+   "yratitle": 0.0483,
+   "white": 0.0014,
+   "cosalinc": 0.0004,
+   "lag_rating": 0.3084
+  },
+  "per_year": {
+   "69": {
+    "n": 11,
+    "pos_rate": 0.0
+   },
+   "70": {
+    "n": 133,
+    "pos_rate": 0.1429
+   },
+   "71": {
+    "n": 250,
+    "pos_rate": 0.236
+   },
+   "72": {
+    "n": 322,
+    "pos_rate": 0.2764
+   },
+   "73": {
+    "n": 669,
+    "pos_rate": 0.2496
+   },
+   "74": {
+    "n": 1450,
+    "pos_rate": 0.1717
+   },
+   "75": {
+    "n": 2003,
+    "pos_rate": 0.1598
+   },
+   "76": {
+    "n": 2127,
+    "pos_rate": 0.1923
+   },
+   "77": {
+    "n": 2286,
+    "pos_rate": 0.1807
+   },
+   "78": {
+    "n": 2314,
+    "pos_rate": 0.1638
+   },
+   "79": {
+    "n": 2362,
+    "pos_rate": 0.177
+   },
+   "80": {
+    "n": 83,
+    "pos_rate": 0.241
+   },
+   "81": {
+    "n": 156,
+    "pos_rate": 0.359
+   },
+   "82": {
+    "n": 201,
+    "pos_rate": 0.3383
+   },
+   "83": {
+    "n": 3162,
+    "pos_rate": 0.172
+   },
+   "84": {
+    "n": 3325,
+    "pos_rate": 0.1738
+   },
+   "85": {
+    "n": 3221,
+    "pos_rate": 0.1487
+   },
+   "86": {
+    "n": 3195,
+    "pos_rate": 0.1768
+   },
+   "87": {
+    "n": 3100,
+    "pos_rate": 0.1529
+   }
+  }
+ },
+ "cc_2020": {
+  "n": 191596,
+  "p": 293,
+  "weeks": {
+   "2020-01-21": {
+    "n": 154,
+    "pos_rate": 0.4805,
+    "n_dead": 181
+   },
+   "2020-01-31": {
+    "n": 34952,
+    "pos_rate": 0.7033,
+    "n_dead": 64
+   },
+   "2020-02-07": {
+    "n": 17419,
+    "pos_rate": 0.6898,
+    "n_dead": 67
+   },
+   "2020-02-14": {
+    "n": 18336,
+    "pos_rate": 0.6877,
+    "n_dead": 11
+   },
+   "2020-02-21": {
+    "n": 18074,
+    "pos_rate": 0.6824,
+    "n_dead": 10
+   },
+   "2020-02-29": {
+    "n": 18326,
+    "pos_rate": 0.7096,
+    "n_dead": 43
+   },
+   "2020-03-07": {
+    "n": 15834,
+    "pos_rate": 0.5514,
+    "n_dead": 14
+   },
+   "2020-03-14": {
+    "n": 18508,
+    "pos_rate": 0.6102,
+    "n_dead": 12
+   },
+   "2020-03-21": {
+    "n": 17588,
+    "pos_rate": 0.6204,
+    "n_dead": 12
+   },
+   "2020-03-31": {
+    "n": 17118,
+    "pos_rate": 0.6179,
+    "n_dead": 12
+   },
+   "2020-04-07": {
+    "n": 15287,
+    "pos_rate": 0.6056,
+    "n_dead": 111
+   }
+  },
+  "n_constant_overall": 5,
+  "sex_cols": [
+   "sexo_F",
+   "sexo_M",
+   "sexo_gestor_vazio",
+   "sexo_gestor_M",
+   "sexo_gestor_F"
+  ],
+  "age_col_present": true,
+  "idade_summary": {
+   "count": 191596.0,
+   "mean": 26.68,
+   "std": 7.57,
+   "min": 0.0,
+   "25%": 21.0,
+   "50%": 24.0,
+   "75%": 30.0,
+   "max": 71.0
+  }
+ },
+ "cc_2019": {
+  "n": 126990,
+  "p": 317,
+  "weeks": {
+   "2019-02-07": {
+    "n": 122,
+    "pos_rate": 0.7131,
+    "n_dead": 207
+   },
+   "2019-02-14": {
+    "n": 10113,
+    "pos_rate": 0.6929,
+    "n_dead": 46
+   },
+   "2019-02-21": {
+    "n": 10056,
+    "pos_rate": 0.7089,
+    "n_dead": 46
+   },
+   "2019-02-28": {
+    "n": 20272,
+    "pos_rate": 0.7694,
+    "n_dead": 45
+   },
+   "2019-03-07": {
+    "n": 101,
+    "pos_rate": 0.5644,
+    "n_dead": 215
+   },
+   "2019-03-14": {
+    "n": 10434,
+    "pos_rate": 0.7062,
+    "n_dead": 44
+   },
+   "2019-03-21": {
+    "n": 10400,
+    "pos_rate": 0.6824,
+    "n_dead": 102
+   },
+   "2019-03-31": {
+    "n": 21143,
+    "pos_rate": 0.753,
+    "n_dead": 44
+   },
+   "2019-04-07": {
+    "n": 190,
+    "pos_rate": 0.6579,
+    "n_dead": 206
+   },
+   "2019-04-14": {
+    "n": 10948,
+    "pos_rate": 0.7371,
+    "n_dead": 44
+   },
+   "2019-04-21": {
+    "n": 10970,
+    "pos_rate": 0.7414,
+    "n_dead": 43
+   },
+   "2019-04-30": {
+    "n": 22241,
+    "pos_rate": 0.7783,
+    "n_dead": 44
+   }
+  },
+  "n_constant_overall": 40,
+  "sex_cols": [
+   "sexo_F",
+   "sexo_M",
+   "sexo_gestor_M",
+   "sexo_gestor_vazio",
+   "sexo_gestor_F"
+  ],
+  "age_col_present": true,
+  "idade_summary": {
+   "count": 126990.0,
+   "mean": 27.89,
+   "std": 7.68,
+   "min": 19.0,
+   "25%": 22.0,
+   "50%": 26.0,
+   "75%": 31.0,
+   "max": 71.0
+  }
+ },
+ "ready_made_2020_files": {
+  "grupoG1PeriodoBinario": {
+   "n_train": 191596,
+   "n_test": 19977,
+   "p_train": 295,
+   "p_test": 296,
+   "n_common": 294,
+   "dead_in_test": 104,
+   "dead_in_train": 5,
+   "dead_in_test_not_train": 99,
+   "test_weeks": [
+    "2020-04-14"
+   ],
+   "train_weeks": [
+    "2020-03-21",
+    "2020-03-31",
+    "2020-04-07"
+   ]
+  },
+  "grupoG1PeriodoBinario_0": {
+   "n_train": 107261,
+   "n_test": 18569,
+   "p_train": 296,
+   "p_test": 297,
+   "n_common": 295,
+   "dead_in_test": 107,
+   "dead_in_train": 8,
+   "dead_in_test_not_train": 99,
+   "test_weeks": [
+    "2020-03-07"
+   ],
+   "train_weeks": [
+    "2020-02-14",
+    "2020-02-21",
+    "2020-02-29"
+   ]
+  },
+  "grupoG1PeriodoBinario_1": {
+   "n_train": 125830,
+   "n_test": 17620,
+   "p_train": 297,
+   "p_test": 297,
+   "n_common": 295,
+   "dead_in_test": 108,
+   "dead_in_train": 8,
+   "dead_in_test_not_train": 100,
+   "test_weeks": [
+    "2020-03-14"
+   ],
+   "train_weeks": [
+    "2020-02-21",
+    "2020-02-29",
+    "2020-03-07"
+   ]
+  },
+  "grupoG1PeriodoBinario_2": {
+   "n_train": 143450,
+   "n_test": 17221,
+   "p_train": 297,
+   "p_test": 297,
+   "n_common": 295,
+   "dead_in_test": 108,
+   "dead_in_train": 6,
+   "dead_in_test_not_train": 102,
+   "test_weeks": [
+    "2020-03-21"
+   ],
+   "train_weeks": [
+    "2020-02-29",
+    "2020-03-07",
+    "2020-03-14"
+   ]
+  },
+  "featuresAbs": {
+   "n_train": 170893,
+   "n_test": 18720,
+   "p_train": 315,
+   "p_test": 316,
+   "n_common": 314,
+   "dead_in_test": 136,
+   "dead_in_train": 5,
+   "dead_in_test_not_train": 131,
+   "test_weeks": [
+    "2020-04-07"
+   ],
+   "train_weeks": [
+    "2020-03-14",
+    "2020-03-21",
+    "2020-03-31"
+   ]
+  },
+  "featuresAbs_0": {
+   "n_train": 84397,
+   "n_test": 17428,
+   "p_train": 316,
+   "p_test": 317,
+   "n_common": 315,
+   "dead_in_test": 94,
+   "dead_in_train": 8,
+   "dead_in_test_not_train": 86,
+   "test_weeks": [
+    "2020-02-07",
+    "2020-02-29"
+   ],
+   "train_weeks": [
+    "2020-02-07",
+    "2020-02-14",
+    "2020-02-21"
+   ]
+  },
+  "featuresAbs_1": {
+   "n_train": 101825,
+   "n_test": 17406,
+   "p_train": 317,
+   "p_test": 317,
+   "n_common": 315,
+   "dead_in_test": 135,
+   "dead_in_train": 8,
+   "dead_in_test_not_train": 127,
+   "test_weeks": [
+    "2020-03-07"
+   ],
+   "train_weeks": [
+    "2020-02-14",
+    "2020-02-21",
+    "2020-02-29"
+   ]
+  },
+  "featuresAbs_2": {
+   "n_train": 119231,
+   "n_test": 17291,
+   "p_train": 317,
+   "p_test": 317,
+   "n_common": 315,
+   "dead_in_test": 135,
+   "dead_in_train": 8,
+   "dead_in_test_not_train": 127,
+   "test_weeks": [
+    "2020-03-14"
+   ],
+   "train_weeks": [
+    "2020-02-21",
+    "2020-02-29",
+    "2020-03-07"
+   ]
+  },
+  "featuresAbs_3": {
+   "n_train": 136522,
+   "n_test": 17179,
+   "p_train": 317,
+   "p_test": 317,
+   "n_common": 315,
+   "dead_in_test": 136,
+   "dead_in_train": 6,
+   "dead_in_test_not_train": 130,
+   "test_weeks": [
+    "2020-03-21"
+   ],
+   "train_weeks": [
+    "2020-02-29",
+    "2020-03-07",
+    "2020-03-14"
+   ]
+  }
+ }
+}

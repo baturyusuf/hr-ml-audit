@@ -1,0 +1,10 @@
+# Datasets are not redistributed
+data/
+
+# Intermediate predictions and run logs
+experiments/p1_main/cache/
+experiments/p1_main/logs/
+
+__pycache__/
+*.py[cod]
+.venv/

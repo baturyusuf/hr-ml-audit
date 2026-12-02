@@ -1,0 +1,443 @@
+{
+ "criteria": {
+  "K3.4": true,
+  "leak_necessary_rate": 1.0,
+  "decoy_redundant_rate": 1.0,
+  "decoy_in_top5_rate": 1.0,
+  "leak_in_top5_rate": 1.0,
+  "redundant_features_flagged": {
+   "year": 15,
+   "decoy": 15,
+   "yratlevl": 7,
+   "lag_rating": 6,
+   "age": 5,
+   "cosalinc": 1
+  }
+ },
+ "runs": [
+  {
+   "seed": 0,
+   "leak_auc": 0.65,
+   "val_auc": 0.7506074036871953,
+   "top5": [
+    "lag_rating",
+    "leak",
+    "year",
+    "decoy",
+    "yratlevl"
+   ],
+   "loss": {
+    "lag_rating": 0.029552137610647233,
+    "leak": 0.015628769330571113,
+    "year": -0.010197166593425067,
+    "decoy": 0.00047531755498353423,
+    "yratlevl": -0.0008377173708330465
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "year",
+    "decoy",
+    "yratlevl"
+   ]
+  },
+  {
+   "seed": 0,
+   "leak_auc": 0.7,
+   "val_auc": 0.758864712160211,
+   "top5": [
+    "lag_rating",
+    "leak",
+    "year",
+    "decoy",
+    "age"
+   ],
+   "loss": {
+    "lag_rating": 0.008910456818800094,
+    "leak": 0.02430736392742805,
+    "year": -0.013860505995354266,
+    "decoy": -0.0027420846673780197,
+    "age": 0.0030991692301254314
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "year",
+    "decoy",
+    "age"
+   ]
+  },
+  {
+   "seed": 0,
+   "leak_auc": 0.8,
+   "val_auc": 0.7980927867411639,
+   "top5": [
+    "lag_rating",
+    "leak",
+    "year",
+    "decoy",
+    "cosalinc"
+   ],
+   "loss": {
+    "lag_rating": -0.02468847176010225,
+    "leak": 0.05970845627471899,
+    "year": -0.0327024504572373,
+    "decoy": 0.0006976374327745116,
+    "cosalinc": 0.0006414296775272277
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "lag_rating",
+    "year",
+    "decoy",
+    "cosalinc"
+   ]
+  },
+  {
+   "seed": 1,
+   "leak_auc": 0.65,
+   "val_auc": 0.7533172620168664,
+   "top5": [
+    "lag_rating",
+    "year",
+    "leak",
+    "decoy",
+    "age"
+   ],
+   "loss": {
+    "lag_rating": 0.030480005022286316,
+    "year": -0.01034289660367882,
+    "leak": 0.021451901144662666,
+    "decoy": 0.0017838742754304748,
+    "age": 0.004974449117960855
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "year",
+    "decoy",
+    "age"
+   ]
+  },
+  {
+   "seed": 1,
+   "leak_auc": 0.7,
+   "val_auc": 0.7611850921798816,
+   "top5": [
+    "lag_rating",
+    "leak",
+    "year",
+    "decoy",
+    "age"
+   ],
+   "loss": {
+    "lag_rating": 0.013093937681796342,
+    "leak": 0.02928013894992354,
+    "year": -0.01105036934731185,
+    "decoy": -0.002543411388034378,
+    "age": 0.00429886789294176
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "year",
+    "decoy",
+    "age"
+   ]
+  },
+  {
+   "seed": 1,
+   "leak_auc": 0.8,
+   "val_auc": 0.7985092179881557,
+   "top5": [
+    "lag_rating",
+    "leak",
+    "year",
+    "decoy",
+    "age"
+   ],
+   "loss": {
+    "lag_rating": -0.03148873124489926,
+    "leak": 0.06285629983049767,
+    "year": -0.030346998137568915,
+    "decoy": 0.0016289785925041045,
+    "age": 0.0014877686400065482
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "lag_rating",
+    "year",
+    "decoy",
+    "age"
+   ]
+  },
+  {
+   "seed": 2,
+   "leak_auc": 0.65,
+   "val_auc": 0.7492125473455123,
+   "top5": [
+    "lag_rating",
+    "year",
+    "leak",
+    "decoy",
+    "yratlevl"
+   ],
+   "loss": {
+    "lag_rating": 0.024613137464163715,
+    "year": -0.01292518885889471,
+    "leak": 0.014825914997802614,
+    "decoy": -0.006898863707702874,
+    "yratlevl": -0.004436101868709019
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "year",
+    "decoy",
+    "yratlevl"
+   ]
+  },
+  {
+   "seed": 2,
+   "leak_auc": 0.7,
+   "val_auc": 0.7584923933287295,
+   "top5": [
+    "lag_rating",
+    "year",
+    "leak",
+    "decoy",
+    "yratlevl"
+   ],
+   "loss": {
+    "lag_rating": 0.012983279971540251,
+    "year": -0.019513424153012382,
+    "leak": 0.022504237554146655,
+    "decoy": -0.003354426936196031,
+    "yratlevl": -0.002323225981961663
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "year",
+    "decoy",
+    "yratlevl"
+   ]
+  },
+  {
+   "seed": 2,
+   "leak_auc": 0.8,
+   "val_auc": 0.7947513758972105,
+   "top5": [
+    "lag_rating",
+    "leak",
+    "year",
+    "decoy",
+    "age"
+   ],
+   "loss": {
+    "lag_rating": -0.0354723251093394,
+    "leak": 0.056298281959528684,
+    "year": -0.03193697030573184,
+    "decoy": -0.0003245652583339087,
+    "age": 0.00487488229016253
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "lag_rating",
+    "year",
+    "decoy",
+    "age"
+   ]
+  },
+  {
+   "seed": 3,
+   "leak_auc": 0.65,
+   "val_auc": 0.7557377529453617,
+   "top5": [
+    "lag_rating",
+    "year",
+    "leak",
+    "decoy",
+    "age"
+   ],
+   "loss": {
+    "lag_rating": 0.023876870278527584,
+    "year": -0.009338523029275736,
+    "leak": 0.02233854395546908,
+    "decoy": 0.002103124280662061,
+    "age": 0.006074748362525306
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "year",
+    "decoy"
+   ]
+  },
+  {
+   "seed": 3,
+   "leak_auc": 0.7,
+   "val_auc": 0.766407767802959,
+   "top5": [
+    "lag_rating",
+    "leak",
+    "year",
+    "decoy",
+    "cosalinc"
+   ],
+   "loss": {
+    "lag_rating": 0.0031038566974282977,
+    "leak": 0.031551593529621114,
+    "year": -0.017164835624751462,
+    "decoy": 0.0017654592253124601,
+    "cosalinc": 0.005884194446188373
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "lag_rating",
+    "year",
+    "decoy"
+   ]
+  },
+  {
+   "seed": 3,
+   "leak_auc": 0.8,
+   "val_auc": 0.797501412518049,
+   "top5": [
+    "lag_rating",
+    "leak",
+    "year",
+    "decoy",
+    "yratlevl"
+   ],
+   "loss": {
+    "lag_rating": -0.033820871785213424,
+    "leak": 0.0629665808692742,
+    "year": -0.02793973256324933,
+    "decoy": 0.0006706844957835578,
+    "yratlevl": -0.006016950216586103
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "lag_rating",
+    "year",
+    "decoy",
+    "yratlevl"
+   ]
+  },
+  {
+   "seed": 4,
+   "leak_auc": 0.65,
+   "val_auc": 0.7525517818653609,
+   "top5": [
+    "lag_rating",
+    "leak",
+    "year",
+    "decoy",
+    "yratlevl"
+   ],
+   "loss": {
+    "lag_rating": 0.022198171050704207,
+    "leak": 0.016540774687676563,
+    "year": -0.00685684391152408,
+    "decoy": -0.0025003452821896754,
+    "yratlevl": -0.00019235356896230016
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "year",
+    "decoy",
+    "yratlevl"
+   ]
+  },
+  {
+   "seed": 4,
+   "leak_auc": 0.7,
+   "val_auc": 0.7631546654947998,
+   "top5": [
+    "lag_rating",
+    "leak",
+    "year",
+    "decoy",
+    "yratlevl"
+   ],
+   "loss": {
+    "lag_rating": 0.009909389582940964,
+    "leak": 0.026678008663444053,
+    "year": -0.019317220164479898,
+    "decoy": -0.000498294515244746,
+    "yratlevl": -0.0005897838324231408
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "year",
+    "decoy",
+    "yratlevl"
+   ]
+  },
+  {
+   "seed": 4,
+   "leak_auc": 0.8,
+   "val_auc": 0.7897017180404712,
+   "top5": [
+    "lag_rating",
+    "leak",
+    "year",
+    "decoy",
+    "yratlevl"
+   ],
+   "loss": {
+    "lag_rating": -0.03606671270429207,
+    "leak": 0.05374641638939459,
+    "year": -0.040084039592357845,
+    "decoy": -0.0006657877665475764,
+    "yratlevl": -0.0009457802331178655
+   },
+   "leak_in_top5": true,
+   "decoy_in_top5": true,
+   "leak_necessary": true,
+   "decoy_redundant": true,
+   "redundant_in_top5": [
+    "lag_rating",
+    "year",
+    "decoy",
+    "yratlevl"
+   ]
+  }
+ ]
+}

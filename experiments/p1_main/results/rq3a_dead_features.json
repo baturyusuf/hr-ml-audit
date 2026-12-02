@@ -1,0 +1,164 @@
+{
+ "grupoG1PeriodoBinario": {
+  "target": "grupo_g1_periodo_binario",
+  "n_train_used": 60000,
+  "n_test": 19977,
+  "p": 293,
+  "n_dead_in_test": 98,
+  "gain_share_on_dead": 0.3777553023030107,
+  "auc_gbm": NaN,
+  "auc_lr": NaN,
+  "auc_gbm_dead_removed": NaN,
+  "top_dead_by_gain": {
+   "result_group_34": 0.1032,
+   "perc_abs_periodo1": 0.0655,
+   "perc_abs_atributoN2": 0.0286,
+   "semana_do_mes_S01": 0.0246,
+   "tempo_no_atributoPrimario": 0.0104
+  }
+ },
+ "grupoG1PeriodoBinario_0": {
+  "target": "grupo_g1_periodo_binario",
+  "n_train_used": 60000,
+  "n_test": 18569,
+  "p": 294,
+  "n_dead_in_test": 98,
+  "gain_share_on_dead": 0.39481452268874523,
+  "auc_gbm": 0.8223064056383307,
+  "auc_lr": 0.8004305752138379,
+  "auc_gbm_dead_removed": 0.8247586948134495,
+  "top_dead_by_gain": {
+   "perc_abs_periodo1": 0.1429,
+   "result_group_34": 0.0894,
+   "semana_do_mes_S01": 0.0256,
+   "result_value_34": 0.0106,
+   "semana_do_mes_S22": 0.0077
+  }
+ },
+ "grupoG1PeriodoBinario_1": {
+  "target": "grupo_g1_periodo_binario",
+  "n_train_used": 60000,
+  "n_test": 17620,
+  "p": 294,
+  "n_dead_in_test": 99,
+  "gain_share_on_dead": 0.3526545725980773,
+  "auc_gbm": 0.8688463438724673,
+  "auc_lr": 0.852679920275829,
+  "auc_gbm_dead_removed": 0.8666340986709451,
+  "top_dead_by_gain": {
+   "perc_abs_periodo1": 0.1211,
+   "result_group_34": 0.0797,
+   "semana_do_mes_S01": 0.0258,
+   "result_value_34": 0.0115,
+   "semana_do_mes_S22": 0.0081
+  }
+ },
+ "grupoG1PeriodoBinario_2": {
+  "target": "grupo_g1_periodo_binario",
+  "n_train_used": 60000,
+  "n_test": 17221,
+  "p": 294,
+  "n_dead_in_test": 100,
+  "gain_share_on_dead": 0.38616990072867285,
+  "auc_gbm": 0.8736393752212184,
+  "auc_lr": 0.8743277288234454,
+  "auc_gbm_dead_removed": 0.876537864497381,
+  "top_dead_by_gain": {
+   "result_group_34": 0.1079,
+   "perc_abs_periodo1": 0.1004,
+   "semana_do_mes_S01": 0.0175,
+   "tempo_no_atributoPrimario": 0.0139,
+   "result_value_34": 0.0122
+  }
+ },
+ "featuresAbs": {
+  "target": "abs_periodo_binario",
+  "n_train_used": 60000,
+  "n_test": 18720,
+  "p": 313,
+  "n_dead_in_test": 129,
+  "gain_share_on_dead": 0.6207750984593052,
+  "auc_gbm": NaN,
+  "auc_lr": NaN,
+  "auc_gbm_dead_removed": NaN,
+  "top_dead_by_gain": {
+   "percAtingimentoMoeda_1": 0.1929,
+   "resultadoMoeda_1": 0.0663,
+   "semana_do_mes_S22": 0.0434,
+   "numero_mensagens_naoautomaticas": 0.0295,
+   "grupoMoeda_1": 0.0255
+  }
+ },
+ "featuresAbs_0": {
+  "target": "abs_periodo_binario",
+  "n_train_used": 60000,
+  "n_test": 17428,
+  "p": 314,
+  "n_dead_in_test": 86,
+  "gain_share_on_dead": 0.6229417633189597,
+  "auc_gbm": 0.5593740299515542,
+  "auc_lr": 0.7454704726107718,
+  "auc_gbm_dead_removed": 0.8096091779591521,
+  "top_dead_by_gain": {
+   "percAtingimentoMoeda_1": 0.3682,
+   "resultadoMoeda_1": 0.0696,
+   "grupoMoeda_1": 0.055,
+   "grupo_g1_periodo_binario_vazio": 0.0357,
+   "percAtingimentoMoeda_2": 0.0125
+  }
+ },
+ "featuresAbs_1": {
+  "target": "abs_periodo_binario",
+  "n_train_used": 60000,
+  "n_test": 17406,
+  "p": 314,
+  "n_dead_in_test": 127,
+  "gain_share_on_dead": 0.721353456590185,
+  "auc_gbm": 0.4420230031770667,
+  "auc_lr": 0.7581568583379339,
+  "auc_gbm_dead_removed": 0.7853178830383356,
+  "top_dead_by_gain": {
+   "percAtingimentoMoeda_1": 0.4188,
+   "semana_do_mes_S22": 0.0721,
+   "grupoMoeda_1": 0.0296,
+   "resultadoMoeda_1": 0.0241,
+   "percAtingimentoMoeda_2": 0.0135
+  }
+ },
+ "featuresAbs_2": {
+  "target": "abs_periodo_binario",
+  "n_train_used": 60000,
+  "n_test": 17291,
+  "p": 314,
+  "n_dead_in_test": 127,
+  "gain_share_on_dead": 0.669829197616549,
+  "auc_gbm": 0.5626053244584068,
+  "auc_lr": 0.7480270669089363,
+  "auc_gbm_dead_removed": 0.7872256589346854,
+  "top_dead_by_gain": {
+   "percAtingimentoMoeda_1": 0.3822,
+   "semana_do_mes_S22": 0.0524,
+   "resultadoMoeda_1": 0.0329,
+   "grupoMoeda_1": 0.0246,
+   "percAtingimentoMoeda_2": 0.0143
+  }
+ },
+ "featuresAbs_3": {
+  "target": "abs_periodo_binario",
+  "n_train_used": 60000,
+  "n_test": 17179,
+  "p": 314,
+  "n_dead_in_test": 130,
+  "gain_share_on_dead": 0.6573222071919212,
+  "auc_gbm": 0.5024134176161676,
+  "auc_lr": 0.718098575418626,
+  "auc_gbm_dead_removed": 0.7442022212388425,
+  "top_dead_by_gain": {
+   "percAtingimentoMoeda_1": 0.304,
+   "resultadoMoeda_1": 0.0675,
+   "semana_do_mes_S22": 0.0381,
+   "grupoMoeda_1": 0.0256,
+   "numero_mensagens_naoautomaticas": 0.0208
+  }
+ }
+}

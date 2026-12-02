@@ -1,0 +1,483 @@
+{
+ "summary": [
+  {
+   "flip": 0.1,
+   "model_auc": 0.9443601631303078,
+   "shap_hit": 1.0,
+   "univariate_hit": 0.0,
+   "mi_hit": 0.0,
+   "shap_interaction_pair_hit": 1.0
+  },
+  {
+   "flip": 0.2,
+   "model_auc": 0.8837634710138262,
+   "shap_hit": 1.0,
+   "univariate_hit": 0.0,
+   "mi_hit": 0.0,
+   "shap_interaction_pair_hit": 0.9
+  },
+  {
+   "flip": 0.3,
+   "model_auc": 0.8388015416888648,
+   "shap_hit": 0.0,
+   "univariate_hit": 0.0,
+   "mi_hit": 0.0,
+   "shap_interaction_pair_hit": 0.0
+  },
+  {
+   "flip": 0.4,
+   "model_auc": 0.8100550059918075,
+   "shap_hit": 0.0,
+   "univariate_hit": 0.0,
+   "mi_hit": 0.0,
+   "shap_interaction_pair_hit": 0.0
+  }
+ ],
+ "criteria": {
+  "K3.3": true,
+  "shap_hit_low_flip": 1.0,
+  "univariate_hit_low_flip": 0.0
+ },
+ "runs": [
+  {
+   "flip": 0.1,
+   "rep": 0,
+   "model_auc": 0.9380604313508901,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 4,
+   "shap_rank_B": 3
+  },
+  {
+   "flip": 0.1,
+   "rep": 1,
+   "model_auc": 0.9481417991477429,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 2,
+   "shap_rank_B": 3
+  },
+  {
+   "flip": 0.1,
+   "rep": 2,
+   "model_auc": 0.946435261523769,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 4,
+   "shap_rank_B": 2
+  },
+  {
+   "flip": 0.1,
+   "rep": 3,
+   "model_auc": 0.93957574915366,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 4,
+   "shap_rank_B": 3
+  },
+  {
+   "flip": 0.1,
+   "rep": 4,
+   "model_auc": 0.9465924066893188,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 2,
+   "shap_rank_B": 3
+  },
+  {
+   "flip": 0.1,
+   "rep": 5,
+   "model_auc": 0.9472090459481503,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 2,
+   "shap_rank_B": 3
+  },
+  {
+   "flip": 0.1,
+   "rep": 6,
+   "model_auc": 0.9453209989929972,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 2,
+   "shap_rank_B": 4
+  },
+  {
+   "flip": 0.1,
+   "rep": 7,
+   "model_auc": 0.937517384461646,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 4,
+   "shap_rank_B": 3
+  },
+  {
+   "flip": 0.1,
+   "rep": 8,
+   "model_auc": 0.9497617014274438,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 2,
+   "shap_rank_B": 3
+  },
+  {
+   "flip": 0.1,
+   "rep": 9,
+   "model_auc": 0.9449868526074618,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 4,
+   "shap_rank_B": 2
+  },
+  {
+   "flip": 0.2,
+   "rep": 0,
+   "model_auc": 0.884196019191557,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 4,
+   "shap_rank_B": 3
+  },
+  {
+   "flip": 0.2,
+   "rep": 1,
+   "model_auc": 0.8882745823693196,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 4,
+   "shap_rank_B": 3
+  },
+  {
+   "flip": 0.2,
+   "rep": 2,
+   "model_auc": 0.885412329808157,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 3,
+   "shap_rank_B": 4
+  },
+  {
+   "flip": 0.2,
+   "rep": 3,
+   "model_auc": 0.8830411373755336,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 5,
+   "shap_rank_B": 4
+  },
+  {
+   "flip": 0.2,
+   "rep": 4,
+   "model_auc": 0.8873206123507213,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 3,
+   "shap_rank_B": 4
+  },
+  {
+   "flip": 0.2,
+   "rep": 5,
+   "model_auc": 0.8914736473037459,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 3,
+   "shap_rank_B": 4
+  },
+  {
+   "flip": 0.2,
+   "rep": 6,
+   "model_auc": 0.8816992476286409,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 4,
+   "shap_rank_B": 5
+  },
+  {
+   "flip": 0.2,
+   "rep": 7,
+   "model_auc": 0.8740467612766466,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 5,
+   "shap_rank_B": 4
+  },
+  {
+   "flip": 0.2,
+   "rep": 8,
+   "model_auc": 0.8821486609558249,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 4,
+   "shap_rank_B": 5
+  },
+  {
+   "flip": 0.2,
+   "rep": 9,
+   "model_auc": 0.8800217118781158,
+   "shap_hit": true,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": true,
+   "shap_rank_A": 4,
+   "shap_rank_B": 3
+  },
+  {
+   "flip": 0.3,
+   "rep": 0,
+   "model_auc": 0.8393863751586818,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 7,
+   "shap_rank_B": 6
+  },
+  {
+   "flip": 0.3,
+   "rep": 1,
+   "model_auc": 0.836941794008311,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 8,
+   "shap_rank_B": 7
+  },
+  {
+   "flip": 0.3,
+   "rep": 2,
+   "model_auc": 0.8408772454837057,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 7,
+   "shap_rank_B": 6
+  },
+  {
+   "flip": 0.3,
+   "rep": 3,
+   "model_auc": 0.8409769978578788,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 8,
+   "shap_rank_B": 7
+  },
+  {
+   "flip": 0.3,
+   "rep": 4,
+   "model_auc": 0.8399770580647684,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 7,
+   "shap_rank_B": 8
+  },
+  {
+   "flip": 0.3,
+   "rep": 5,
+   "model_auc": 0.8437865231061896,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 7,
+   "shap_rank_B": 6
+  },
+  {
+   "flip": 0.3,
+   "rep": 6,
+   "model_auc": 0.840105321696593,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 8,
+   "shap_rank_B": 7
+  },
+  {
+   "flip": 0.3,
+   "rep": 7,
+   "model_auc": 0.83703269678433,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 7,
+   "shap_rank_B": 6
+  },
+  {
+   "flip": 0.3,
+   "rep": 8,
+   "model_auc": 0.8332374966286362,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 7,
+   "shap_rank_B": 8
+  },
+  {
+   "flip": 0.3,
+   "rep": 9,
+   "model_auc": 0.8356939080995521,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 7,
+   "shap_rank_B": 8
+  },
+  {
+   "flip": 0.4,
+   "rep": 0,
+   "model_auc": 0.8099337739026166,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 10,
+   "shap_rank_B": 9
+  },
+  {
+   "flip": 0.4,
+   "rep": 1,
+   "model_auc": 0.8096915207815965,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 11,
+   "shap_rank_B": 10
+  },
+  {
+   "flip": 0.4,
+   "rep": 2,
+   "model_auc": 0.809068984876296,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 9,
+   "shap_rank_B": 10
+  },
+  {
+   "flip": 0.4,
+   "rep": 3,
+   "model_auc": 0.8100359793557759,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 10,
+   "shap_rank_B": 9
+  },
+  {
+   "flip": 0.4,
+   "rep": 4,
+   "model_auc": 0.8104819213447716,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 10,
+   "shap_rank_B": 9
+  },
+  {
+   "flip": 0.4,
+   "rep": 5,
+   "model_auc": 0.8116025618809077,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 9,
+   "shap_rank_B": 10
+  },
+  {
+   "flip": 0.4,
+   "rep": 6,
+   "model_auc": 0.8115751984790837,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 10,
+   "shap_rank_B": 9
+  },
+  {
+   "flip": 0.4,
+   "rep": 7,
+   "model_auc": 0.808851290315844,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 10,
+   "shap_rank_B": 9
+  },
+  {
+   "flip": 0.4,
+   "rep": 8,
+   "model_auc": 0.8093633173270394,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 11,
+   "shap_rank_B": 10
+  },
+  {
+   "flip": 0.4,
+   "rep": 9,
+   "model_auc": 0.8099455116541432,
+   "shap_hit": false,
+   "univariate_hit": false,
+   "mi_hit": false,
+   "shap_interaction_pair_hit": false,
+   "shap_rank_A": 10,
+   "shap_rank_B": 9
+  }
+ ]
+}
